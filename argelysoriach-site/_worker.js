@@ -3,6 +3,15 @@ const CANONICAL_HOST = 'angelventures.biz';
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.hostname === 'argelysoriach.com' || url.hostname === 'www.argelysoriach.com') {
+      url.protocol = 'https:';
+      url.host = 'theangel.biz';
+      return new Response(null, {
+        status: 301,
+        headers: { Location: url.href, 'Cache-Control': 'no-store' },
+      });
+    }
+
     if (url.pathname === '/schema/biography.json') return Response.redirect('https://theangel.biz/schema/biography.json', 301);
     if (url.pathname === '/intake' || url.pathname === '/intake/') {
       return Response.redirect('https://angelventures.biz/' + url.search + '#intake', 301);

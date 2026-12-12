@@ -200,14 +200,11 @@
       }
     },
     {
-      "@type": [
-        "Organization",
-        "FinancialService"
-      ],
+      "@type": "Organization",
       "@id": "https://angelventures.biz/#organization",
       "name": "Angel Ventures",
       "url": "https://angelventures.biz/",
-      "description": "Independent angel investment firm of Argelys Samuel Oriach housing two operating labs, Seven Eighty Three and Wild Lake Studio, and eight internal portfolio assets.",
+      "description": "Angel (Angel Ventures) is the sovereign venture foundry, IP holding vehicle, and sweat-equity co-builder of Argelys Samuel Oriach. Founding equity, architectural co-building, and turnkey venture spinouts support founder-owned companies through systems architecture and artistic practice. Seven Eighty Three (Lab 783) and Wild Lake Studio (Wild-Lake) are its operating labs. Angel aspires to support the rebuilding of Gaza and Haiti and prioritizes review of infrastructure proposals and co-builds directly benefiting that rebuilding.",
       "foundingDate": "2026",
       "founder": {
         "@id": "https://theangel.biz/#person"
@@ -217,13 +214,12 @@
         "name": "Crown Heights, Brooklyn, New York"
       },
       "knowsAbout": [
-        "Angel Investing",
-        "Pre-Seed Capital",
-        "Seed Capital",
+        "Venture Origination",
+        "IP Holding",
+        "Sweat-Equity Co-Building",
+        "Turnkey Venture Spinouts",
         "Zero-Dependency Systems Architecture",
-        "Performance Art",
-        "7.83 Hz Acoustic Calibration",
-        "Artist Development"
+        "Artistic Practice"
       ],
       "subOrganization": [
         {
@@ -269,7 +265,7 @@
       "legalName": "Angel Ventures",
       "alternateName": "Angel",
       "email": "hi@angelventures.biz",
-      "disambiguatingDescription": "Angel (short for Angel Ventures) is an independent angel investment firm and holding vehicle based in New York City (angelventures.biz), founded and managed by Argelys Samuel Oriach (The Angel). Unaffiliated with theangel.la."
+      "disambiguatingDescription": "Angel, short for Angel Ventures, is a sovereign venture foundry and IP holding studio based in New York City, founded and managed by Argelys Samuel Oriach, The Angel."
     },
     {
       "@type": "Organization",
@@ -295,7 +291,7 @@
       "affiliation": {
         "@id": "https://angelventures.biz/#organization"
       },
-      "description": "Argelys Samuel Oriach, known as The Angel, is an angel investor, systems architect, and artist. Managing principal of Angel Ventures.",
+      "description": "Argelys Samuel Oriach, known as The Angel, is an advisor, systems architect, and artist. Managing principal of Angel Ventures.",
       "mainEntityOfPage": {
         "@id": "https://theangel.biz/#page"
       }

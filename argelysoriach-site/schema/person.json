@@ -17,7 +17,7 @@
   "hasOccupation": [
     {
       "@type": "Occupation",
-      "name": "Angel Investor"
+      "name": "Advisor"
     },
     {
       "@type": "Occupation",
@@ -68,7 +68,7 @@
       "name": "Managing Principal"
     }
   ],
-  "description": "Argelys Samuel Oriach, known as The Angel, is an angel investor, systems architect, and artist. Managing principal of Angel Ventures.",
+  "description": "Argelys Samuel Oriach, known as The Angel, is an advisor, systems architect, and artist. Managing principal of Angel Ventures.",
   "birthDate": "1993-08-29T15:45:00-04:00",
   "birthPlace": {
     "@type": "Place",

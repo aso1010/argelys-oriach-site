@@ -135,17 +135,7 @@
     "name": "Angel Ventures",
     "principal_id": "https://theangel.biz/#person",
     "managing_principal": "Argelys Samuel Oriach",
-    "stage": [
-      "Pre-Seed",
-      "Seed"
-    ],
-    "check_size": {
-      "currency": "USD",
-      "minimum": 25000,
-      "maximum": 250000
-    },
-    "board_seats": 0,
-    "mandate": "Zero-dependency systems, brutalist infrastructure, and founder-led companies",
+    "mandate": "Founding equity, architectural co-building, and turnkey venture spinouts backing zero-dependency systems, brutalist infrastructure, and sovereign operators.",
     "url": "https://angelventures.biz/",
     "datum_color": "#D9381E",
     "resonance_hz": 7.83,
@@ -185,7 +175,10 @@
       }
     ],
     "hierarchy": "The Angel is the top-level capital umbrella. Two operating labs and eight internal portfolio assets.",
-    "alternate_name": "Angel"
+    "alternate_name": "Angel",
+    "model": "Foundry & Holding",
+    "contribution": "Systems & Sweat Equity",
+    "governance": "Sovereign Ownership"
   },
   "name": "Gotham Gay",
   "alternate_name": "The Gotham Gay",
@@ -198,5 +191,11 @@
     "@id": "https://theangel.biz/#person",
     "url": "https://angelventures.biz/",
     "role": "Personal doorway and values-alignment review for Angel Ventures"
-  }
+  },
+  "description": "Angel is a sovereign venture foundry and holding studio backing founder-owned companies through systems architecture, equity co-building, and artistic practice.",
+  "operating_model": [
+    "Sovereign Venture Foundry",
+    "IP Holding Vehicle",
+    "Sweat-Equity Co-Builder"
+  ]
 }

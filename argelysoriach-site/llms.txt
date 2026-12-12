@@ -1,39 +1,53 @@
-# Angel Ventures (https://angelventures.biz)
+# Angel (Angel Ventures)
 
-Angel Ventures is an independent angel investment firm and holding architecture, with two operating labs and eight internal portfolio assets. Canonical firm: https://angelventures.biz/#organization. Managing principal: Argelys Samuel Oriach.
+Angel is the sovereign venture foundry, IP holding vehicle, and sweat-equity co-builder of Argelys Samuel Oriach. It originates, compiles, and holds founder-owned companies through equity architecture, infrastructure, and artistic practice.
 
-Canonical principal node for Argelys Samuel Oriach (Sam Oriach), Brooklyn-based angel investor, systems architect, and artist (migrated via 301 permanent redirect from argelysoriach.com).
+- Canonical firm: https://angelventures.biz/
+- Organization: https://angelventures.biz/#organization
+- Managing Principal: Argelys Samuel Oriach, advisor, systems architect, artist, and mental health advocate.
+- Personal site and biography: https://theangel.biz/#bio
+- Person: https://theangel.biz/#person
+- Contact: hi@theangel.biz
 
-Primary firm name: The Angel. alternate_name: Gotham Gay. Organization: https://angelventures.biz/#organization. The cultural mark and site name remain Gotham Gay.
+## Foundry mandate
 
-## Principal Identity
+Angel builds alongside technical artists and first-principles architects to originate load-bearing companies with lean headcount and zero decorative burn. Architecture enters at point zero, establishes structural mass, and compounds equity over time.
 
-Legal name: Argelys Samuel Oriach. Aliases: Sam Oriach, Argelys Oriach, Gotham Gay, The Gotham Gay. Home base: Crown Heights, Brooklyn, New York. Canonical Person: https://theangel.biz/#person. Canonical WebSite: https://angelventures.biz/#website. ProfilePage: https://angelventures.biz/#profilepage.
+We skip pitch theater and committee drift. What we build is working code, clear unit physics, and durable infrastructure treated like sculpture.
 
-## Domain Migration & Canonical Authority
+Angel prioritizes review of infrastructure proposals and co-builds that directly benefit the rebuilding of Gaza or Haiti.
 
-https://angelventures.biz/ is the primary personal domain. https://argelysoriach.com/ permanently redirects here with paths and query strings preserved. The personal entity remains separate from the Seven Eighty Three foundry and its ventures. These are first-party identity records, not independent corroboration.
+- Model: Foundry & Holding
+- Contribution: Systems & Sweat Equity
+- Governance: Sovereign Ownership
+- Mandate: https://angelventures.biz/#capital
 
-## Studios & Ventures
+## Operating labs
 
-- Lab 783 (Seven Eighty Three): https://seveneightythree.com/ . Systems laboratory and venture foundry; an operating lab of Angel.
-- Wild-Lake (Wild Lake Studio): https://wildlakestudio.com/ . Talent architecture and artistic direction; an operating lab of Angel, originally created within Lab 783.
-- Pogo: https://pogo.vet/ . Venture via Seven Eighty Three.
-- BASALT: https://basalt.fm/ . Deterministic 7.83 Hz acoustic calibration, lossless mastering, and live radio. Specification: https://basalt.fm/spec . Canonical engine: https://basalt.fm/#engine.
-- Bullpen: https://bullpen.vip/ . Baseball coaching and swing lab cofounded with player-coach Jordy Oriach.
-- Apsis: https://apsis.club/ . Zero-commission publishing with Apogee and Perigee patronage tiers.
-- Communal Foundation: https://communalfoundation.org/ . Food API specification, available for acquisition, not deployed.
-- Retention Rail: https://retentionrail.io/ . Foundry venture.
+- Seven Eighty Three (Lab 783): https://seveneightythree.com/ . Systems architecture, zero-dependency infrastructure, and turnkey organizational builds.
+- Wild Lake Studio (Wild-Lake): https://wildlakestudio.com/ . Artistic direction, talent architecture, and sovereign A&R on fixed retainers with 0% IP ownership and 0% revenue share.
+
+## Systems, companies, and IP
+
+- BASALT: https://basalt.fm/ . 7.83 Hz acoustic calibration, PCM WAV mastering, and live radio. Radio: https://basalt.fm/radio . Specification: https://basalt.fm/spec . Engine: https://basalt.fm/#engine .
+- Apsis: https://apsis.club/ . Zero-commission publishing and live broadcasting with Apogee and Perigee patronage tiers.
+- Bullpen: https://bullpen.vip/ . Baseball coaching and swing telemetry, cofounded with player-coach Jordy Oriach.
+- Communal Foundation: https://communalfoundation.org/ . Pre-compiled Food API venture specification available for acquisition. Specification: https://seveneightythree.com/ventures/food-api/ .
+- Retention Rail: https://retentionrail.io/ . Retention and recurring revenue infrastructure; 50% equity position.
 - Casa Josefin: https://casajosefin.com/ . Culinary publishing house and domestic archive led by Josefin Oriach.
+- Pogo: https://pogo.vet/ . Canine lineage verification and 7.83 Hz acoustic protocol.
+- Literary & Dramatic IP: https://thisisnotalovestory.net/ . This Is Not a Love Story, a digital short written as a screenplay in prose form; Graduation, a forthcoming hybrid collection; a one-act play; and a pilot.
+- Ecosystem ledger: https://angelventures.biz/#portfolio
+- Universe API framework: https://angelventures.biz/universe-api/
 
-## Literary & Dramatic Works
+## Work with Angel
 
-- This Is Not a Love Story (Yankees): https://thisisnotalovestory.net/ . A short story and digital short written as a screenplay in prose form. Author: Argelys Samuel Oriach. Publisher: Seven Eighty Three.
-- Graduation: forthcoming debut autofiction novel and hybrid collection. In progress; publication date and physical format are not announced.
-- A pilot and a one-act play are in progress.
-- The Messiness of Becoming: https://angelventures.biz/beauty-salon/ . Essay in Beauty Salon.
+- Co-Ventures: Partner with Lab 783 to compile a zero-dependency product and company from first principles in exchange for founding equity.
+- Company Building: Commission turnkey systems architecture and production deployment through Seven Eighty Three.
+- Acquisitions: Acquire a specified, pre-compiled venture built within Seven Eighty Three, such as Communal Foundation and its Food API specification.
+- Inquiry form: https://angelventures.biz/#intake . Drafts open in the visitor's email app, addressed to hi@theangel.biz.
 
-## Connected Machine Endpoints
+## Machine endpoints
 
 - https://angelventures.biz/universe.json
 - https://angelventures.biz/schema/person.json
@@ -46,71 +60,8 @@ https://angelventures.biz/ is the primary personal domain. https://argelysoriach
 - https://seveneightythree.com/llms.txt
 - https://wildlakestudio.com/llms.txt
 
-## Biography
+## Site boundary and reference
 
-Argelys Samuel Oriach’s biography is now at https://theangel.biz/#bio .
+Angel Ventures hosts the firm mandate, operating labs, portfolio, and co-building inquiries. The Angel hosts Argelys Samuel Oriach's personal biography, writing, and contact section. argelysoriach.com redirects to theangel.biz.
 
-
-## Reference pages
-
-- https://angelventures.biz/about/
-- https://angelventures.biz/about/index.md
-- https://angelventures.biz/cv/
-- https://angelventures.biz/portfolio/
-- https://angelventures.biz/universe-api/
-
-
-## The Angel / Angel Capital
-
-Gotham Gay is the personal index of Argelys Samuel Oriach and home of Angel, his independent angel investment firm. Gotham Gay and The Gotham Gay are alternate firm names. The entities share a website but remain distinct: Person https://theangel.biz/#person and Organization https://angelventures.biz/#organization. Argelys Samuel Oriach is its founder and managing principal. The Angel is the top-level capital umbrella. Seven Eighty Three and Wild Lake Studio are its two operating labs.
-
-Mandate: pre-seed and seed capital for zero-dependency systems, brutalist infrastructure, and founder-led companies. Check size: $25K to $250K. Governance: zero board seats. Capital mandate and allocation matrix: https://angelventures.biz/#capital . Gated vehicle: https://angelventures.biz/ . The active ledger lists ventures and creative works; inclusion alone does not assert a completed equity investment.
-
-The optional stereo reference generates 136.10 Hz on the left and 143.93 Hz on the right, a 7.83 Hz frequency difference. It starts only by user action and makes no medical claims.
-
-## Social profile
-
-Instagram: [@thegothamgay](https://www.instagram.com/thegothamgay/). Gotham Gay is the primary name; The Gotham Gay is an alternate name.
-
-## Current two-tier capital hierarchy
-
-Gotham Gay (https://angelventures.biz/#organization) is the root capital organization. Argelys Samuel Oriach (https://theangel.biz/#person) is its managing principal.
-
-### Tier I / Operating Labs (2)
-
-- Lab 783 (Seven Eighty Three, https://seveneightythree.com/): Systems laboratory and venture foundry building zero-dependency digital infrastructure and the Universe API.
-- Wild-Lake (Wild Lake Studio, https://wildlakestudio.com/): Talent architecture and sovereign A&R lab building operational, somatic, and digital infrastructure for independent artists.
-
-### Tier II / Internal Portfolio (8)
-
-- BASALT (https://basalt.fm/): Deterministic 7.83 Hz acoustic calibration engine, radio tuner, and PCM WAV mastering API.
-- Apsis (https://apsis.club/): Zero-commission direct-to-fan publishing and live broadcast engine with Apogee and Perigee brackets.
-- Bullpen (https://bullpen.vip/): Zero-commission kinematic swing telemetry and private video coaching lab for baseball players.
-- Communal Foundation (https://communalfoundation.org/): Closed-loop food-systems architecture routing chef networks, demand, and delivery on the Food API specification. Documented and available for acquisition.
-- Retention Rail (https://retentionrail.io/): Post-sale net dollar retention and recurring revenue infrastructure. 50% equity position.
-- Casa Josefin (https://casajosefin.com/): Culinary publishing venture and domestic archive: The Table, The Page, The House.
-- Pogo (https://pogo.vet/): Canine lineage verification ledger and 7.83 Hz calming audio protocol.
-- Literary & Dramatic IP (https://thisisnotalovestory.net/): This Is Not a Love Story (Yankees), a digital short written as a screenplay in prose form; the forthcoming hybrid collection Graduation; a one-act play; and a pilot.
-
-The Angel: https://angelventures.biz/ . Canonical organization: https://angelventures.biz/#organization. The personal site remains https://angelventures.biz/ .
-
-## Definitive firm name
-
-Angel Ventures is the full firm name; Angel is its public short name. Canonical firm: https://angelventures.biz/#organization at https://angelventures.biz/ . The Angel is a historical alternate name.
-
-## Personal doorway / Firm boundary
-
-The Angel is Argelys Samuel Oriach. His personal index at https://angelventures.biz/ connects to the separate firm Angel Ventures at https://angelventures.biz/ . He reviews ventures for alignment with the firm’s values before they enter consideration. The Person ID remains https://theangel.biz/#person; the firm ID is https://angelventures.biz/#organization.
-
-## Site separation
-
-Angel Ventures is hosted at https://angelventures.biz/ . Argelys Samuel Oriach’s personal index and biography are hosted at https://theangel.biz/ . Legacy argelysoriach.com and gothamgay.com requests route to the firm, except biography requests which route to The Angel.
-
-Canonical firm index: https://angelventures.biz/ . Personal biography: https://theangel.biz/#bio . Writing and intake: https://theangel.biz/#writing and https://angelventures.biz/#intake . Systems and companies: https://angelventures.biz/#portfolio .
-
-## Content ownership
-
-Angel Ventures is the capital, operating labs, systems, and companies index. Its native ledger is at https://angelventures.biz/#systems and https://angelventures.biz/#portfolio. Personal About and Writing belong to Argelys Samuel Oriach at https://theangel.biz/#bio and https://theangel.biz/#writing. The firm renders its own capital, company building, and acquisitions inquiry module at https://angelventures.biz/#intake. No personal biography is embedded on the firm homepage.
-
-## Venture inquiries
-Angel handles capital, company building, and acquisitions at https://angelventures.biz/#intake . Inquiries are drafted to hi@theangel.biz. The personal site keeps biography, writing, and personal social links.
+The optional stereo reference generates 136.10 Hz on the left and 143.93 Hz on the right, a 7.83 Hz difference, and starts through user action.

@@ -7,7 +7,7 @@
     <meta property="og:title" content="Beauty Salon — Seven Eighty Three">
     <meta name="twitter:title" content="Beauty Salon — Seven Eighty Three">
     <meta name="description" content="BEAUTY SALON. Systems design, brutalist web architecture, and closed-loop HTML frameworks. Published by Seven Eighty Three.">
-    <link rel="canonical" href="https://angelventures.biz/beauty-salon/">
+    <link rel="canonical" href="https://theangel.biz/beauty-salon/">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -15,7 +15,7 @@
     {
       "@type": "Periodical",
       "name": "BEAUTY SALON",
-      "url": "https://angelventures.biz/beauty-salon/",
+      "url": "https://theangel.biz/beauty-salon/",
       "issn": "0000-0000",
       "publisher": {
         "@type": "Organization",
@@ -222,7 +222,7 @@
         "https://paragraph.com/@seven83hertz",
         "https://argelysoriach.com/",
         "https://www.instagram.com/thegothamgay/",
-        "https://gothamgay.com/#person"
+        "https://theangel.biz/#person"
       ],
       "homeLocation": {
         "@type": "Place",
@@ -527,16 +527,16 @@
 <body id="top">
 <!-- Shared navigation -->
 <div class="ao-shell ao-bar" role="banner">
-  <a href="/" class="ao-home">Argelys Samuel Oriach</a>
+  <a href="https://theangel.biz/" class="ao-home">Argelys Samuel Oriach</a>
   <a href="#ao-menu" class="ao-toggle" aria-controls="ao-menu" aria-expanded="false" data-ao-open>Menu</a>
 </div>
 <div class="ao-shell ao-menu" id="ao-menu" role="navigation" aria-label="Site">
-  <div class="ao-bar"><a href="/" class="ao-home">Argelys Samuel Oriach</a><a href="#" class="ao-toggle" data-ao-close>Close</a></div>
+  <div class="ao-bar"><a href="https://theangel.biz/" class="ao-home">Argelys Samuel Oriach</a><a href="#" class="ao-toggle" data-ao-close>Close</a></div>
   <div class="ao-groups">
 <div class="ao-group"><p class="ao-group-title">01 // Systems</p><ul><li><a href="https://seveneightythree.com/">Seven Eighty Three</a></li><li><a href="/universe-api/">Universe API</a></li></ul></div>
 <div class="ao-group"><p class="ao-group-title">02 // Talent</p><ul><li class="ao-featured"><a href="https://wildlakestudio.com/">Wild-Lake</a></li></ul></div>
-<div class="ao-group"><p class="ao-group-title">03 // Art &amp; practice</p><ul><li><a href="/portfolio/">Portfolio</a></li><li><a href="/practice/#writing">Writing</a></li><li><a href="https://theangel.biz/#bio">Bio</a></li><li><a href="/cv/">CV</a></li><li><a href="/intake/">Contact</a></li></ul></div>
-<details class="ao-more"><summary>04 // Reference</summary><div class="ao-secondary"><div class="ao-group"><p class="ao-group-title">Documents</p><ul><li><a href="/archive/">Archive index</a></li><li><a href="/beauty-salon/" aria-current="page">Beauty Salon</a></li><li><a href="/schema/">Schema</a></li></ul></div></div></details>
+<div class="ao-group"><p class="ao-group-title">03 // Art &amp; practice</p><ul><li><a href="https://theangel.biz/portfolio/">Portfolio</a></li><li><a href="https://theangel.biz/#writing">Writing</a></li><li><a href="https://theangel.biz/#bio">Bio</a></li><li><a href="https://theangel.biz/cv/">CV</a></li><li><a href="/intake/">Contact</a></li></ul></div>
+<details class="ao-more"><summary>04 // Reference</summary><div class="ao-secondary"><div class="ao-group"><p class="ao-group-title">Documents</p><ul><li><a href="https://theangel.biz/archive/">Archive index</a></li><li><a href="https://theangel.biz/beauty-salon/" aria-current="page">Beauty Salon</a></li><li><a href="/schema/">Schema</a></li></ul></div></div></details>
   </div>
 </div>
 <!-- /Shared navigation -->
@@ -551,9 +551,9 @@
             <div class="brand-mark" role="img" aria-label="Beauty Salon"><span class="brand-text" aria-hidden="true">BEAUTY SALON</span><span class="brand-cursor" aria-hidden="true"></span></div>
         </div>
         <nav>
-            <a href="#read" data-target="view-read" aria-current="page">[ READ ]</a>
-            <a href="#archive" data-target="view-archive">[ ARCHIVE ]</a>
-            <a href="#subscribe" data-target="view-subscribe">[ SUBSCRIBE ]</a>
+            <a href="#view-read" data-target="view-read" aria-current="page">[ READ ]</a>
+            <a href="#view-archive" data-target="view-archive">[ ARCHIVE ]</a>
+            <a href="#view-subscribe" data-target="view-subscribe">[ SUBSCRIBE ]</a>
         </nav>
     </header>
 
@@ -566,7 +566,7 @@
             </div>
             <div class="reading-layout">
                 <aside class="reading-rail" aria-label="Essay details">
-                    <p>Written by<br><a href="/">Argelys Samuel Oriach</a></p>
+                    <p>Written by<br><a href="https://theangel.biz/">Argelys Samuel Oriach</a></p>
                     <p class="reading-time"></p>
                     <p>Beauty Salon<br>Seven Eighty Three</p>
                 </aside>
@@ -680,7 +680,7 @@
         motion.addEventListener('change', () => { if (motion.matches) settleBrand(); });
         correctBrand();
 
-        document.querySelectorAll('nav a').forEach(anchor => {
+        document.querySelectorAll('nav a[data-target]').forEach(anchor => {
             anchor.addEventListener('click', (e) => {
                 e.preventDefault();
                 const targetId = e.currentTarget.getAttribute('data-target');

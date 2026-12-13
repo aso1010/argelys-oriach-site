@@ -3,9 +3,9 @@
   "@graph": [
     {
       "@type": "CreativeWork",
-      "@id": "https://angelventures.biz/banana-republic/#work",
+      "@id": "https://theangel.biz/banana-republic/#work",
       "name": "Banana Republic, Rebrand Concept",
-      "url": "https://angelventures.biz/banana-republic/",
+      "url": "https://theangel.biz/banana-republic/",
       "description": "An independent, speculative rebrand concept for the clothing retailer Banana Republic. The wordmark is wayward: every letter leaves the line, and the one R in the name is cut. Includes a re-architected homepage. Not affiliated with Banana Republic or Gap Inc.",
       "creativeWorkStatus": "Concept",
       "genre": [
@@ -72,10 +72,10 @@
     },
     {
       "@type": "BlogPosting",
-      "@id": "https://angelventures.biz/beauty-salon/#the-messiness-of-becoming",
+      "@id": "https://theangel.biz/beauty-salon/#the-messiness-of-becoming",
       "headline": "The Messiness of Becoming",
       "name": "The Messiness of Becoming",
-      "url": "https://angelventures.biz/beauty-salon/",
+      "url": "https://theangel.biz/beauty-salon/",
       "description": "An essay on migration, identity, and finding a voice between cultures, homes, and creative forms.",
       "author": {
         "@id": "https://theangel.biz/#person"
@@ -86,7 +86,7 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Beauty Salon",
-        "url": "https://angelventures.biz/beauty-salon/"
+        "url": "https://theangel.biz/beauty-salon/"
       },
       "inLanguage": "en"
     },

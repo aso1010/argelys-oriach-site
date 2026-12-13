@@ -12,6 +12,19 @@ export default {
       });
     }
 
+    const personalPages = new Set(["beauty-salon", "cv", "portfolio", "archive", "ethos", "nothing-artist", "matter-and-body-architecture", "mad-matter", "sovereignty", "banana-republic", "community-presentation"]);
+    const firstSegment = url.pathname.split('/')[1];
+    if (personalPages.has(firstSegment) || firstSegment === 'beauty-supply') {
+      const destination = new URL(url.href);
+      destination.protocol = 'https:';
+      destination.host = 'theangel.biz';
+      if (firstSegment === 'beauty-supply') destination.pathname = '/beauty-salon/';
+      return new Response(null, { status: 301, headers: { Location: destination.href } });
+    }
+    if (url.pathname.startsWith('/this-is-not-a-love-story-yankees')) {
+      return Response.redirect('https://thisisnotalovestory.net/', 301);
+    }
+
     if (url.pathname === '/schema/biography.json') return Response.redirect('https://theangel.biz/schema/biography.json', 301);
     if (url.pathname === '/intake' || url.pathname === '/intake/') {
       return Response.redirect('https://angelventures.biz/' + url.search + '#intake', 301);

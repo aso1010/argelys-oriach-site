@@ -139,14 +139,6 @@
     "url": "https://angelventures.biz/",
     "datum_color": "#D9381E",
     "resonance_hz": 7.83,
-    "operating_labs": [
-      {
-        "@id": "https://seveneightythree.com/#organization"
-      },
-      {
-        "@id": "https://wildlakestudio.com/#organization"
-      }
-    ],
     "portfolio_assets": [
       {
         "@id": "https://basalt.fm/#engine"
@@ -174,11 +166,20 @@
         "@id": "https://angelventures.biz/#literary-dramatic-ip"
       }
     ],
-    "hierarchy": "The Angel is the top-level capital umbrella. Two operating labs and eight internal portfolio assets.",
+    "hierarchy": "Angel is the foundry and holding studio. Lab 783 is Angel’s infrastructure engine. Wild-Lake is a venture within Angel.",
     "alternate_name": "Angel",
     "model": "Foundry & Holding",
     "contribution": "Systems & Sweat Equity",
-    "governance": "Sovereign Ownership"
+    "governance": "Sovereign Ownership",
+    "infrastructure_engine": {
+      "@id": "https://seveneightythree.com/#organization"
+    },
+    "studio_ventures": [
+      {
+        "@id": "https://wildlakestudio.com/#organization"
+      }
+    ],
+    "origin": "Angel Ventures grew out of the Seven Eighty Three (Lab 783) practice."
   },
   "name": "Gotham Gay",
   "alternate_name": "The Gotham Gay",

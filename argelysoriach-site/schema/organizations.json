@@ -10,7 +10,7 @@
         "783"
       ],
       "url": "https://seveneightythree.com/",
-      "description": "Systems laboratory and venture foundry building zero-dependency digital infrastructure and the Universe API. An operating lab of Angel.",
+      "description": "The infrastructure engine of Angel, building zero-dependency digital systems, turnkey companies, and the Universe API.",
       "founder": {
         "@id": "https://theangel.biz/#person"
       },
@@ -32,7 +32,7 @@
       "name": "Wild Lake Studio",
       "legalName": "Wild Lake Studio",
       "url": "https://wildlakestudio.com/",
-      "description": "Talent architecture and sovereign A&R operating lab of Angel, building operational, somatic, and digital infrastructure for independent artists with zero ownership or backend percentages.",
+      "description": "A venture within Angel providing artistic direction, talent architecture, and sovereign A&R for independent artists on fixed retainers with 0% IP ownership and 0% revenue share.",
       "founder": {
         "@id": "https://theangel.biz/#person"
       },
@@ -204,7 +204,7 @@
       "@id": "https://angelventures.biz/#organization",
       "name": "Angel Ventures",
       "url": "https://angelventures.biz/",
-      "description": "Angel (Angel Ventures) is the sovereign venture foundry, IP holding vehicle, and sweat-equity co-builder of Argelys Samuel Oriach. Founding equity, architectural co-building, and turnkey venture spinouts support founder-owned companies through systems architecture and artistic practice. Seven Eighty Three (Lab 783) and Wild Lake Studio (Wild-Lake) are its operating labs. Angel aspires to support the rebuilding of Gaza and Haiti and prioritizes review of infrastructure proposals and co-builds directly benefiting that rebuilding.",
+      "description": "Angel (Angel Ventures) is the sovereign venture foundry, IP holding vehicle, and sweat-equity co-builder of Argelys Samuel Oriach. Founding equity, architectural co-building, and turnkey venture spinouts support founder-owned companies through systems architecture and artistic practice. Angel Ventures grew out of the Seven Eighty Three (Lab 783) practice. Seven Eighty Three (Lab 783) is its infrastructure engine. Wild Lake Studio (Wild-Lake) is a venture within Angel. Angel aspires to support the rebuilding of Gaza and Haiti and prioritizes review of infrastructure proposals and co-builds directly benefiting that rebuilding.",
       "foundingDate": "2026",
       "founder": {
         "@id": "https://theangel.biz/#person"

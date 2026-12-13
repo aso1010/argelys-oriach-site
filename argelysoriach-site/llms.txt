@@ -22,10 +22,12 @@ Angel prioritizes review of infrastructure proposals and co-builds that directly
 - Governance: Sovereign Ownership
 - Mandate: https://angelventures.biz/#capital
 
-## Operating labs
+## Infrastructure engine and studio venture
 
-- Seven Eighty Three (Lab 783): https://seveneightythree.com/ . Systems architecture, zero-dependency infrastructure, and turnkey organizational builds.
-- Wild Lake Studio (Wild-Lake): https://wildlakestudio.com/ . Artistic direction, talent architecture, and sovereign A&R on fixed retainers with 0% IP ownership and 0% revenue share.
+Angel Ventures grew out of the Seven Eighty Three (Lab 783) practice. Lab 783 continues as Angel’s infrastructure engine; Wild-Lake is a venture within Angel.
+
+- Seven Eighty Three (Lab 783): https://seveneightythree.com/ . Angel’s infrastructure engine for systems architecture, zero-dependency infrastructure, and turnkey organizational builds.
+- Wild Lake Studio (Wild-Lake): https://wildlakestudio.com/ . A venture within Angel providing artistic direction, talent architecture, and sovereign A&R on fixed retainers with 0% IP ownership and 0% revenue share.
 
 ## Systems, companies, and IP
 
@@ -62,6 +64,6 @@ Angel prioritizes review of infrastructure proposals and co-builds that directly
 
 ## Site boundary and reference
 
-Angel Ventures hosts the firm mandate, operating labs, portfolio, and co-building inquiries. The Angel hosts Argelys Samuel Oriach's personal biography, writing, and contact section. argelysoriach.com redirects to theangel.biz.
+Angel Ventures hosts the firm mandate, infrastructure engine, portfolio ventures, and co-building inquiries. The Angel hosts Argelys Samuel Oriach's personal biography, writing, and contact section. argelysoriach.com redirects to theangel.biz.
 
 The optional stereo reference generates 136.10 Hz on the left and 143.93 Hz on the right, a 7.83 Hz difference, and starts through user action.

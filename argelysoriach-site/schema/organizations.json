@@ -204,7 +204,7 @@
       "@id": "https://angelventures.biz/#organization",
       "name": "Angel Ventures",
       "url": "https://angelventures.biz/",
-      "description": "Angel (Angel Ventures) is the sovereign venture foundry, IP holding vehicle, and sweat-equity co-builder of Argelys Samuel Oriach. Founding equity, architectural co-building, and turnkey venture spinouts support founder-owned companies through systems architecture and artistic practice. Angel Ventures grew out of the Seven Eighty Three (Lab 783) practice. Seven Eighty Three (Lab 783) is its infrastructure engine. Wild Lake Studio (Wild-Lake) is a venture within Angel. Angel aspires to support the rebuilding of Gaza and Haiti and prioritizes review of infrastructure proposals and co-builds directly benefiting that rebuilding.",
+      "description": "Angel, also called Angel Ventures, is a house, artistic studio, and systems architecture practice founded by Argelys Samuel Oriach, known as The Angel. It operates as a foundry for zero-dependency digital infrastructure, creative systems, and ventures.",
       "foundingDate": "2026",
       "founder": {
         "@id": "https://theangel.biz/#person"
@@ -214,12 +214,12 @@
         "name": "Crown Heights, Brooklyn, New York"
       },
       "knowsAbout": [
-        "Venture Origination",
-        "IP Holding",
-        "Sweat-Equity Co-Building",
-        "Turnkey Venture Spinouts",
-        "Zero-Dependency Systems Architecture",
-        "Artistic Practice"
+        "Artistic practice",
+        "Systems architecture",
+        "Zero-dependency infrastructure",
+        "Creative systems",
+        "Venture development",
+        "Artist development"
       ],
       "subOrganization": [
         {
@@ -255,17 +255,16 @@
           "@id": "https://angelventures.biz/#literary-dramatic-ip"
         }
       ],
-      "sameAs": [
-        "https://theangel.biz/#organization",
-        "https://angelventures.biz/#organization"
-      ],
       "subjectOf": {
         "@id": "https://angelventures.biz/#profilepage"
       },
       "legalName": "Angel Ventures",
       "alternateName": "Angel",
-      "email": "hi@angelventures.biz",
-      "disambiguatingDescription": "Angel, short for Angel Ventures, is a sovereign venture foundry and IP holding studio based in New York City, founded and managed by Argelys Samuel Oriach, The Angel."
+      "email": "hi@theangel.biz",
+      "disambiguatingDescription": "Angel and Angel Ventures name the same house, studio, and systems architecture practice. The Angel names founder Argelys Samuel Oriach at theangel.biz. The practice operates as a foundry for systems and ventures.",
+      "mainEntityOfPage": {
+        "@id": "https://angelventures.biz/#profilepage"
+      }
     },
     {
       "@type": "Organization",
@@ -284,14 +283,19 @@
         "Argelys Oriach"
       ],
       "url": "https://theangel.biz/",
-      "jobTitle": "Managing Principal",
+      "jobTitle": [
+        "Founder and Managing Principal",
+        "Artist",
+        "Systems Architect",
+        "Advisor"
+      ],
       "worksFor": {
         "@id": "https://angelventures.biz/#organization"
       },
       "affiliation": {
         "@id": "https://angelventures.biz/#organization"
       },
-      "description": "Argelys Samuel Oriach, known as The Angel, is an advisor, systems architect, and artist. Managing principal of Angel Ventures.",
+      "description": "Argelys Samuel Oriach, known as The Angel, is an artist, systems architect, advisor, and mental health advocate. He is the founder and managing principal of Angel (Angel Ventures), a house, studio, and systems architecture practice operating as a foundry.",
       "mainEntityOfPage": {
         "@id": "https://theangel.biz/#page"
       }

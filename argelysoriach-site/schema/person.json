@@ -12,9 +12,18 @@
   "additionalName": "Samuel",
   "familyName": "Oriach",
   "url": "https://theangel.biz/",
-  "email": "hello@seveneightythree.com",
-  "jobTitle": "Managing Principal",
+  "email": "hi@theangel.biz",
+  "jobTitle": [
+    "Founder and Managing Principal",
+    "Artist",
+    "Systems Architect",
+    "Advisor"
+  ],
   "hasOccupation": [
+    {
+      "@type": "Occupation",
+      "name": "Founder and Managing Principal"
+    },
     {
       "@type": "Occupation",
       "name": "Advisor"
@@ -68,7 +77,7 @@
       "name": "Managing Principal"
     }
   ],
-  "description": "Argelys Samuel Oriach, known as The Angel, is an advisor, systems architect, and artist. Managing principal of Angel Ventures.",
+  "description": "Argelys Samuel Oriach, known as The Angel, is an artist, systems architect, advisor, and mental health advocate. He is the founder and managing principal of Angel (Angel Ventures), a house, studio, and systems architecture practice operating as a foundry.",
   "birthDate": "1993-08-29T15:45:00-04:00",
   "birthPlace": {
     "@type": "Place",
@@ -150,8 +159,7 @@
     "https://www.linkedin.com/in/argelys-samuel-oriach/",
     "https://paragraph.com/@seven83hertz",
     "https://argelysoriach.com/",
-    "https://www.instagram.com/thegothamgay/",
-    "https://theangel.biz/#person"
+    "https://www.instagram.com/thegothamgay/"
   ],
   "mainEntityOfPage": {
     "@id": "https://theangel.biz/#page"

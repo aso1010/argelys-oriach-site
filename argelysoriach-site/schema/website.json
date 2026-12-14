@@ -4,16 +4,13 @@
   "@id": "https://angelventures.biz/#website",
   "url": "https://angelventures.biz/",
   "name": "Angel Ventures",
-  "description": "Angel is a sovereign venture foundry and holding studio backing founder-owned companies through systems architecture, equity co-building, and artistic practice.",
+  "description": "Angel (Angel Ventures) is a house, artistic studio, and systems architecture practice. Founded by The Angel, Argelys Samuel Oriach, it operates as a foundry for infrastructure, creative systems, and ventures.",
   "about": {
     "@id": "https://theangel.biz/#person"
   },
   "publisher": {
     "@id": "https://angelventures.biz/#organization"
   },
-  "alternateName": [
-    "The Gotham Gay",
-    "Argelys Samuel Oriach"
-  ],
+  "alternateName": "Angel",
   "inLanguage": "en-US"
 }

@@ -1,8 +1,8 @@
 # Argelys Samuel Oriach
 
-Argelys Samuel Oriach, also known as Argelys Oriach, is a Dominican-born angel investor, systems architect, and artist based in Crown Heights, Brooklyn. He is the principal of Seven Eighty Three (Lab 783) and the founder and artistic director of Wild Lake Studio, known as Wild-Lake.
+Argelys Samuel Oriach, known as The Angel, is an artist, systems architect, advisor, and mental health advocate based in Brooklyn. He is the founder and managing principal of Angel (Angel Ventures), a house, studio, and systems architecture practice operating as a foundry for digital infrastructure, creative systems, and ventures.
 
-He operates two laboratories: Seven Eighty Three (Lab 783), a venture foundry that births infrastructure and whole companies, and Wild Lake Studio (Wild-Lake), the research laboratory created within it, which guides developing and independent artists.
+Seven Eighty Three (Lab 783) is Angel’s systems architecture engine. Wild Lake Studio (Wild-Lake) is a studio venture within Angel that guides developing and independent artists.
 
 ## Early life and education
 
@@ -20,7 +20,7 @@ He has described these corporate roles as an undercover durational performance: 
 
 ## Laboratories
 
-For fifteen years, he guided independent multidisciplinary artists, building the live production and physical carrying capacity that became Wild Lake Studio (Wild-Lake). Wild-Lake operates as a research laboratory inside Seven Eighty Three (Lab 783), a venture foundry that builds infrastructure and whole companies. Inside Lab 783, he architected BASALT, a deterministic 7.83 Hz acoustic calibration engine for lossless masters and live streams, and Apsis, a zero-commission publishing system built on universal Apogee and Perigee patronage tiers. He also cofounded Bullpen, a baseball coaching and swing lab, with his brother, player-coach Jordy Oriach. He is also an angel investor.
+For fifteen years, he guided independent multidisciplinary artists, building the live production and physical carrying capacity that became Wild Lake Studio (Wild-Lake). Wild-Lake operates as a research laboratory inside Seven Eighty Three (Lab 783), a venture foundry that builds infrastructure and whole companies. Inside Lab 783, he architected BASALT, a deterministic 7.83 Hz acoustic calibration engine for lossless masters and live streams, and Apsis, a zero-commission publishing system built on universal Apogee and Perigee patronage tiers. He also cofounded Bullpen, a baseball coaching and swing lab, with his brother, player-coach Jordy Oriach. He also advises founders.
 
 [Seven Eighty Three](https://seveneightythree.com/) engineers automated infrastructure for executive leadership. [Wild Lake Studio](https://wildlakestudio.com/) formalizes what Oriach describes as a fifteen-year independent practice of guiding twelve or more developing and independent multidisciplinary artists. He identifies New York, Tampa, and Santiago as locations of artists supported by the studio. His central offering to artists is his undivided attention.
 
@@ -39,7 +39,7 @@ His biography also lists a pilot, a one-act play, and his debut hybrid collectio
 
 ## External links
 
-- [Personal website](https://angelventures.biz/)
+- [Personal website](https://theangel.biz/)
 - [Wild Lake Studio](https://wildlakestudio.com/)
 - [Seven Eighty Three](https://seveneightythree.com/)
 - [LinkedIn](https://www.linkedin.com/in/argelys-samuel-oriach/)

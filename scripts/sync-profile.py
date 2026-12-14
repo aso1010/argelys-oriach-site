@@ -7,11 +7,11 @@ read=lambda p:json.loads((root/p).read_text())
 write=lambda p,v:(root/p).write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
 home=(root/'index.html').read_text()
 person=read('schema/person.json')
-person['jobTitle']='Managing Principal'
+person['jobTitle']=['Founder and Managing Principal','Artist','Systems Architect','Advisor']
 person['worksFor']={'@id':'https://angelventures.biz/#organization'}
 person['affiliation']={'@id':'https://angelventures.biz/#organization'}
-person['hasOccupation']=[{'@type':'Occupation','name':name} for name in ['Angel Investor','Systems Architect','Artist','Performance Artist','Artistic Director','Multidisciplinary Artist','Actor','Vocalist','Writer','Engineer','Talent Architect','Developer','Angel Investor','Managing Principal']]
-person['description']='Brooklyn-based angel investor, systems architect, and artist. Managing principal of Angel, an independent angel investment firm.'
+person['hasOccupation']=[{'@type':'Occupation','name':name} for name in ['Advisor','Systems Architect','Artist','Performance Artist','Artistic Director','Multidisciplinary Artist','Actor','Vocalist','Writer','Engineer','Talent Architect','Developer','Founder and Managing Principal']]
+person['description']='Argelys Samuel Oriach, known as The Angel, is an artist, systems architect, advisor, and mental health advocate. He is the founder and managing principal of Angel (Angel Ventures), a house, studio, and systems architecture practice operating as a foundry.'
 person['mainEntityOfPage']={'@id':'https://theangel.biz/#page'}
 person['alternateName']=['The Angel','Sam Oriach','Argelys Oriach']
 person['homeLocation']={'@type':'Place','name':'Crown Heights, Brooklyn, New York'}
@@ -23,14 +23,14 @@ write('schema/person.json',person)
 organizations=read('schema/organizations.json')
 for org in organizations['@graph']:
  if org.get('@id')=='https://seveneightythree.com/#organization':
-  org['description']='Systems laboratory and venture foundry building zero-dependency digital infrastructure and the Universe API. An operating lab of Angel.'
+  org['description']='The systems architecture engine within Angel (Angel Ventures), building zero-dependency digital infrastructure and the Universe API.'
   org['parentOrganization']={'@id':'https://angelventures.biz/#organization'}
  if org.get('@id')=='https://wildlakestudio.com/#organization':
   org['name']='Wild Lake Studio';org['alternateName']='Wild-Lake'
-  org['description']='Talent architecture and sovereign A&R operating lab of Angel, building operational, somatic, and digital infrastructure for independent artists with zero ownership or backend percentages.'
+  org['description']='A studio venture within Angel (Angel Ventures), providing artistic direction, talent architecture, and sovereign A&R for independent artists who retain their work.'
   org['parentOrganization']={'@id':'https://angelventures.biz/#organization'}
 write('schema/organizations.json',organizations)
-website=read('schema/website.json');website['name']='Angel Ventures';website['alternateName']=['The Gotham Gay','Argelys Samuel Oriach'];website['description']='Angel Ventures is an independent angel investment firm led by Argelys Samuel Oriach, backing founder-led systems and infrastructure at pre-seed and seed.';write('schema/website.json',website)
+website=read('schema/website.json');website['name']='Angel Ventures';website['alternateName']='Angel';website['description']='Angel, also called Angel Ventures, is a house, artistic studio, and systems architecture practice founded by Argelys Samuel Oriach, known as The Angel. It operates as a foundry for zero-dependency digital infrastructure, creative systems, and ventures.';write('schema/website.json',website)
 summary='Brooklyn-based performance artist, artistic director, and systems architect. Principal of Seven Eighty Three (Lab 783) and founder of Wild Lake Studio (Wild-Lake).'
 canonical={x['@id']:{k:v for k,v in x.items() if k!='@context'} for x in [person,website,*organizations['@graph']]}
 canonical['https://angelventures.biz/#profilepage']={'@type':'WebPage','@id':'https://angelventures.biz/#profilepage','url':'https://angelventures.biz/','name':'Angel Ventures','description':website['description']}
@@ -85,12 +85,12 @@ for path in root.rglob('*.html'):
   for attr,key in [('name','description'),('property','og:description'),('name','twitter:description')]:
    result=re.sub(rf'(<meta {attr}="{key}" content=")[^"]*',lambda m:m[1]+(website['description'] if path==root/'index.html' else summary),result)
  if path==root/'index.html':
-  result=re.sub(r'<title>.*?</title>',lambda m:'<title>Angel Ventures | Independent Angel Investment Firm</title>',result)
+  result=re.sub(r'<title>.*?</title>',lambda m:'<title>Angel | House, Studio &amp; Systems Architecture</title>',result)
   for attr,key in [('property','og:title'),('name','twitter:title')]:
-   result=re.sub(rf'(<meta {attr}="{key}" content=")[^"]*',lambda m:m[1]+'Argelys Samuel Oriach | The Angel',result)
+   result=re.sub(rf'(<meta {attr}="{key}" content=")[^"]*',lambda m:m[1]+'Angel | House, Studio &amp; Systems Architecture',result)
  if result!=source:path.write_text(result)
 llms=root/'llms.txt';text=llms.read_text();text=text.replace('Systems architecture, art, and talent infrastructure.','Systems Architect & Performance Artist.')
 text=re.sub(r'\n## Biography\n.*?(?=\n## |\Z)','',text,flags=re.S)
 text=text.replace('\n## Current practice','\n## Biography\n\nPersonal biography: https://theangel.biz/#bio .\n\n## Current practice',1)
-text=text.replace('Talent architecture, structural mentorship, and development of artistic work.','Research laboratory of Seven Eighty Three (Lab 783), guiding developing and independent artists. Structural stewardship, physical carrying capacity, and live production architecture.')
+text=text.replace('Talent architecture, structural mentorship, and development of artistic work.','A studio venture within Angel (Angel Ventures), guiding developing and independent artists. Structural stewardship, physical carrying capacity, and live production architecture.')
 llms.write_text(text)

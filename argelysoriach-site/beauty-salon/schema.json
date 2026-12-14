@@ -13,9 +13,29 @@
       "creator": {
         "@type": "Person",
         "name": "Argelys Samuel Oriach",
-        "url": "https://angelventures.biz",
-        "alternateName": "Argelys Oriach",
-        "description": "Brooklyn-based artist, writer, and systems architect. Principal of Seven Eighty Three, founder of Wild Lake Studio."
+        "url": "https://theangel.biz/",
+        "alternateName": [
+          "The Angel",
+          "Sam Oriach",
+          "Argelys Oriach"
+        ],
+        "description": "Argelys Samuel Oriach, known as The Angel, is an artist, systems architect, advisor, and mental health advocate. He is the founder and managing principal of Angel (Angel Ventures), a house, studio, and systems architecture practice operating as a foundry.",
+        "@id": "https://theangel.biz/#person",
+        "jobTitle": [
+          "Founder and Managing Principal",
+          "Artist",
+          "Systems Architect",
+          "Advisor"
+        ],
+        "worksFor": {
+          "@id": "https://angelventures.biz/#organization"
+        },
+        "affiliation": {
+          "@id": "https://angelventures.biz/#organization"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://theangel.biz/#page"
+        }
       },
       "about": "Systems design, brutalist web architecture, and closed-loop HTML frameworks.",
       "hasPart": [
@@ -34,24 +54,21 @@
       ]
     },
     {
-      "@type": [
-        "Organization",
-        "FinancialService"
-      ],
+      "@type": "Organization",
       "@id": "https://angelventures.biz/#organization",
       "name": "Angel Ventures",
       "legalName": "Angel Ventures",
       "alternateName": "Angel",
       "url": "https://angelventures.biz/",
-      "email": "hi@angelventures.biz",
+      "email": "hi@theangel.biz",
       "founder": {
         "@id": "https://theangel.biz/#person"
       },
-      "disambiguatingDescription": "Angel (short for Angel Ventures) is an independent angel investment firm and holding vehicle based in New York City (angelventures.biz), founded and managed by Argelys Samuel Oriach (The Angel). Unaffiliated with theangel.la.",
-      "sameAs": [
-        "https://theangel.biz/#organization",
-        "https://angelventures.biz/#organization"
-      ]
+      "disambiguatingDescription": "Angel and Angel Ventures name the same house, studio, and systems architecture practice. The Angel names founder Argelys Samuel Oriach at theangel.biz. The practice operates as a foundry for systems and ventures.",
+      "description": "Angel, also called Angel Ventures, is a house, artistic studio, and systems architecture practice founded by Argelys Samuel Oriach, known as The Angel. It operates as a foundry for zero-dependency digital infrastructure, creative systems, and ventures.",
+      "mainEntityOfPage": {
+        "@id": "https://angelventures.biz/#profilepage"
+      }
     },
     {
       "@type": "Person",
@@ -63,14 +80,19 @@
         "Argelys Oriach"
       ],
       "url": "https://theangel.biz/",
-      "jobTitle": "Managing Principal",
+      "jobTitle": [
+        "Founder and Managing Principal",
+        "Artist",
+        "Systems Architect",
+        "Advisor"
+      ],
       "worksFor": {
         "@id": "https://angelventures.biz/#organization"
       },
       "affiliation": {
         "@id": "https://angelventures.biz/#organization"
       },
-      "description": "Argelys Samuel Oriach, known as The Angel, is an angel investor, systems architect, and artist. Managing principal of Angel Ventures.",
+      "description": "Argelys Samuel Oriach, known as The Angel, is an artist, systems architect, advisor, and mental health advocate. He is the founder and managing principal of Angel (Angel Ventures), a house, studio, and systems architecture practice operating as a foundry.",
       "mainEntityOfPage": {
         "@id": "https://theangel.biz/#page"
       }

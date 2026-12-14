@@ -1,55 +1,43 @@
-# Angel (Angel Ventures)
+# Angel / Angel Ventures
 
-Angel is the sovereign venture foundry, IP holding vehicle, and sweat-equity co-builder of Argelys Samuel Oriach. It originates, compiles, and holds founder-owned companies through equity architecture, infrastructure, and artistic practice.
+Angel, also called Angel Ventures, is a house, artistic studio, and systems architecture practice founded by Argelys Samuel Oriach, known as The Angel. It operates as a foundry for zero-dependency digital infrastructure, creative systems, and ventures.
 
-- Canonical firm: https://angelventures.biz/
-- Organization: https://angelventures.biz/#organization
-- Managing Principal: Argelys Samuel Oriach, advisor, systems architect, artist, and mental health advocate.
-- Personal site and biography: https://theangel.biz/#bio
+## The artist and the house
+
+The Angel is the personal identity of Argelys Samuel Oriach at https://theangel.biz/ . Angel and Angel Ventures name the same house, artistic studio, and systems architecture practice at https://angelventures.biz/ . The house extends the founder's sensibility and worldbuilding. It operates as a foundry, building systems and ventures from raw material.
+
 - Person: https://theangel.biz/#person
+- House: https://angelventures.biz/#organization
+- Founder and managing principal: Argelys Samuel Oriach
 - Contact: hi@theangel.biz
+- The founder's voice, biography and essays: https://theangel.biz/
+- The house, active builds and infrastructure: https://angelventures.biz/
 
-## Foundry mandate
+## Engine, studio and active work
 
-Angel builds alongside technical artists and first-principles architects to originate load-bearing companies with lean headcount and zero decorative burn. Architecture enters at point zero, establishes structural mass, and compounds equity over time.
-
-We skip pitch theater and committee drift. What we build is working code, clear unit physics, and durable infrastructure treated like sculpture.
-
-Angel prioritizes review of infrastructure proposals and co-builds that directly benefit the rebuilding of Gaza or Haiti.
-
-- Model: Foundry & Holding
-- Contribution: Systems & Sweat Equity
-- Governance: Sovereign Ownership
-- Mandate: https://angelventures.biz/#capital
-
-## Infrastructure engine and studio venture
-
-Angel Ventures grew out of the Seven Eighty Three (Lab 783) practice. Lab 783 continues as Angel’s infrastructure engine; Wild-Lake is a venture within Angel.
-
-- Seven Eighty Three (Lab 783): https://seveneightythree.com/ . Angel’s infrastructure engine for systems architecture, zero-dependency infrastructure, and turnkey organizational builds.
-- Wild Lake Studio (Wild-Lake): https://wildlakestudio.com/ . A venture within Angel providing artistic direction, talent architecture, and sovereign A&R on fixed retainers with 0% IP ownership and 0% revenue share.
-
-## Systems, companies, and IP
-
-- BASALT: https://basalt.fm/ . 7.83 Hz acoustic calibration, PCM WAV mastering, and live radio. Radio: https://basalt.fm/radio . Specification: https://basalt.fm/spec . Engine: https://basalt.fm/#engine .
+- Lab 783 (Seven Eighty Three): https://seveneightythree.com/ . Angel's systems architecture engine. Angel grew out of this practice.
+- Wild-Lake (Wild Lake Studio): https://wildlakestudio.com/ . A studio venture within Angel providing artistic direction, talent architecture and sovereign A&R. Artists retain their work; engagements use fixed retainers or project fees with 0% IP ownership and 0% revenue share.
+- BASALT: https://basalt.fm/ . Audio calibration, lossless mastering and live broadcasting. Radio: https://basalt.fm/radio . Specification: https://basalt.fm/spec .
 - Apsis: https://apsis.club/ . Zero-commission publishing and live broadcasting with Apogee and Perigee patronage tiers.
-- Bullpen: https://bullpen.vip/ . Baseball coaching and swing telemetry, cofounded with player-coach Jordy Oriach.
-- Communal Foundation: https://communalfoundation.org/ . Pre-compiled Food API venture specification available for acquisition. Specification: https://seveneightythree.com/ventures/food-api/ .
-- Retention Rail: https://retentionrail.io/ . Retention and recurring revenue infrastructure; 50% equity position.
+- Bullpen: https://bullpen.vip/ . Baseball coaching and swing telemetry, cofounded with Jordy Oriach.
+- Communal Foundation: https://communalfoundation.org/ . Food-systems specification available for acquisition. Specification: https://seveneightythree.com/ventures/food-api/ .
+- Retention Rail: https://retentionrail.io/ . Retention and recurring revenue infrastructure.
 - Casa Josefin: https://casajosefin.com/ . Culinary publishing house and domestic archive led by Josefin Oriach.
-- Pogo: https://pogo.vet/ . Canine lineage verification and 7.83 Hz acoustic protocol.
-- Literary & Dramatic IP: https://thisisnotalovestory.net/ . This Is Not a Love Story, a digital short written as a screenplay in prose form; Graduation, a forthcoming hybrid collection; a one-act play; and a pilot.
-- Ecosystem ledger: https://angelventures.biz/#portfolio
-- Universe API framework: https://angelventures.biz/universe-api/
+- Pogo: https://pogo.vet/ . Canine lineage verification and audio tools.
+- This Is Not a Love Story (Yankees): https://thisisnotalovestory.net/ . A digital short written as a screenplay in prose form.
 
 ## Work with Angel
 
-- Co-Ventures: Partner with Lab 783 to compile a zero-dependency product and company from first principles in exchange for founding equity.
-- Company Building: Commission turnkey systems architecture and production deployment through Seven Eighty Three.
-- Acquisitions: Acquire a specified, pre-compiled venture built within Seven Eighty Three, such as Communal Foundation and its Food API specification.
-- Inquiry form: https://angelventures.biz/#intake . Drafts open in the visitor's email app, addressed to hi@theangel.biz.
+The practice builds zero-dependency digital infrastructure, creative systems and ventures. Contributions include artistic direction, systems architecture and co-building. Engagements include co-ventures, company building and acquisitions of specified systems.
 
-## Machine endpoints
+Angel prioritizes review of infrastructure proposals and co-builds that directly benefit the rebuilding of Gaza or Haiti.
+
+- Practice: https://angelventures.biz/#capital
+- Active systems and ventures: https://angelventures.biz/#portfolio
+- Universe API framework: https://angelventures.biz/universe-api/
+- Inquiries: https://angelventures.biz/#intake . Drafts are addressed to hi@theangel.biz and sent by the visitor.
+
+## Canonical machine endpoints
 
 - https://angelventures.biz/universe.json
 - https://angelventures.biz/schema/person.json
@@ -57,13 +45,8 @@ Angel Ventures grew out of the Seven Eighty Three (Lab 783) practice. Lab 783 co
 - https://angelventures.biz/schema/organizations.json
 - https://angelventures.biz/schema/works.json
 - https://angelventures.biz/schema/deployments.json
-- https://angelventures.biz/robots.txt
 - https://angelventures.biz/sitemap.xml
-- https://seveneightythree.com/llms.txt
-- https://wildlakestudio.com/llms.txt
+- https://theangel.biz/universe.json
+- https://theangel.biz/schema/biography.json
 
-## Site boundary and reference
-
-Angel Ventures hosts the firm mandate, infrastructure engine, portfolio ventures, and co-building inquiries. The Angel hosts Argelys Samuel Oriach's personal biography, writing, and contact section. argelysoriach.com redirects to theangel.biz.
-
-The optional stereo reference generates 136.10 Hz on the left and 143.93 Hz on the right, a 7.83 Hz difference, and starts through user action.
+The optional stereo reference generates 136.10 Hz on the left and 143.93 Hz on the right, a 7.83 Hz difference. It starts only through user action.

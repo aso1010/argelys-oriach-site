@@ -848,7 +848,7 @@ h1{font-size:var(--s55);line-height:var(--s55);font-weight:800;font-stretch:110%
 .axis .mandate{margin:var(--s21) 0 0;font-size:var(--s21);line-height:var(--s34)}
 .axis::after{content:"";display:block;height:var(--s34);margin:var(--s34) auto 0}
 .equilibrium{margin:0 var(--s34) var(--s55);position:relative;border:var(--rule)}
-.datum{height:var(--s233);border-bottom:var(--rule);display:block;width:100%}
+.datum{height:var(--s233);border-top:var(--rule);border-bottom:var(--rule);display:block;width:100%}
 .datum path,.datum line,.datum circle,.datum-mobile path,.datum-mobile circle{fill:none;stroke:#000000;stroke-width:1;vector-effect:non-scaling-stroke}
 .datum-mobile{display:none}
 .nodes{display:grid;grid-template-columns:minmax(0,1fr);position:relative}
@@ -885,6 +885,11 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
 .hub-surface>.hub-content{flex:1;display:flex;flex-direction:column}
 .hub-surface .equilibrium{flex:1;display:flex;flex-direction:column;margin-bottom:0}
 .hub-surface .nodes{flex:1}
+.house-node{align-items:center;text-align:center}
+.house-node .focus{max-width:55rem}
+.house-node .destination{width:100%}
+.house-node .index{margin-bottom:var(--s21)}
+.house-node .short{margin-bottom:var(--s21)}
 .hub-continue{display:block;align-self:center;margin:var(--s13) 0;padding:var(--s5) var(--s13);font-size:var(--s21);line-height:var(--s34);text-decoration:none}
 .masthead{padding-right:var(--s144)}
 .hub-menu{position:fixed;right:var(--s21);top:var(--s13);z-index:10;background:var(--paper);color:var(--ink);border:var(--rule);font-size:var(--s13);line-height:var(--s21)}
@@ -938,17 +943,15 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
 
 
 @media(min-width:987px){
- .nodes{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto auto auto 1fr auto auto}
- .node{display:grid;grid-template-rows:subgrid;grid-row:span 7;padding:var(--s34)}
+ .nodes{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto auto 1fr auto auto}
+ .nodes>.node{display:grid;grid-template-rows:subgrid;grid-row:span 7;padding:var(--s34)}
  .node+.node{border-top:0;border-left:var(--rule)}
  .node h2{font-size:clamp(34px,3vw,55px);line-height:1}
  .node .terms{min-height:var(--s21)}
  .node .destination{margin:0;padding-top:var(--s21);align-self:start}
 }
 @media(max-width:986px){
- .equilibrium{padding-left:var(--s55)}
- .datum{display:none}
- .datum-mobile{display:block;position:absolute;top:0;left:0;width:var(--s55);height:100%;border-right:var(--rule)}
+ .datum{display:block;height:var(--s144)}
  .node{padding:var(--s21)}
  .node+.node{border-left:0;border-top:var(--rule)}
  .node .terms:empty{display:none}
@@ -1035,32 +1038,33 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 <header class="axis">
 <p class="index">00 / Angel</p>
 <p class="capital-thesis">Angel (Angel Ventures) is a house, artistic studio, and systems architecture practice founded by <a href="https://theangel.biz/">Argelys Samuel Oriach, known as The Angel</a>. It operates as a foundry for digital infrastructure, creative systems, and ventures.</p>
-<p class="roles">House / Systems / Artists</p>
-<p class="mandate">One house, one engine, a practice across systems and art.</p>
+<p class="roles">House / Systems Lab / Artists Lab</p>
+<p class="mandate">One house. Two labs. A practice across systems and art.</p>
 </header>
-<section class="equilibrium" id="laboratories" aria-label="Angel practice, Lab 783 infrastructure engine, and Wild-Lake venture">
-<svg class="datum" viewBox="0 0 1200 233" preserveAspectRatio="none" role="img" aria-label="Three geometric junctions connect holding, infrastructure, and artists">
-<path d="M0 178 H1200 M600 0 V233"/>
-<circle cx="600" cy="116.5" r="34"/><circle cx="600" cy="116.5" r="55"/><circle cx="600" cy="116.5" r="89"/>
-<circle cx="566" cy="116.5" r="55"/><circle cx="634" cy="116.5" r="55"/>
-<path d="M600 21 L509.356 178 H690.644 Z"/>
-<path stroke-dasharray="3 3" d="M200 0 V165 M600 0 V8 M1000 0 V165"/>
-<path d="M200 191 V233 M600 34 V233 M1000 191 V233"/>
-<g class="datum-node"><circle cx="200" cy="178" r="13"/><path d="M192 178 H208 M200 170 V186"/></g><g class="datum-node"><circle cx="600" cy="21" r="13"/><path d="M592 21 H608 M600 13 V29"/></g><g class="datum-node"><circle cx="1000" cy="178" r="13"/><path d="M992 178 H1008 M1000 170 V186"/></g>
-</svg>
-<svg class="datum-mobile" viewBox="0 0 55 1200" preserveAspectRatio="none" aria-hidden="true"><path stroke-dasharray="3 3" d="M27.5 0 V1200"/><path d="M27.5 200 C-6.5 333 -6.5 467 27.5 600 C61.5 467 61.5 333 27.5 200 M27.5 600 C-6.5 733 -6.5 867 27.5 1000 C61.5 867 61.5 733 27.5 600"/><circle cx="27.5" cy="200" r="13"/><circle cx="27.5" cy="200" r="21"/><path d="M19.5 200 H35.5 M27.5 192 V208"/><circle cx="27.5" cy="600" r="13"/><circle cx="27.5" cy="600" r="21"/><path d="M19.5 600 H35.5 M27.5 592 V608"/><circle cx="27.5" cy="1000" r="13"/><circle cx="27.5" cy="1000" r="21"/><path d="M19.5 1000 H35.5 M27.5 992 V1008"/></svg>
-<div class="nodes">
-<section class="node" aria-labelledby="capital-umbrella">
+<section class="equilibrium" id="laboratories" aria-label="Angel Ventures house and its two laboratories">
+<section class="node house-node" aria-labelledby="capital-umbrella">
 <p class="index">01 / HOUSE</p>
-<h2 id="capital-umbrella">Angel</h2>
-<p class="short">Angel Ventures</p>
+<h2 id="capital-umbrella">Angel Ventures</h2>
+<p class="short">Angel</p>
 <h3>House, Studio &amp; Systems Architecture</h3>
 <p class="focus">The founder’s sensibility and worldbuilding guide systems, creative work, and ventures built from raw material. Angel and Angel Ventures name the same house.</p>
 <p class="terms">ARTISTIC PRACTICE // SYSTEMS ARCHITECTURE</p>
 <p class="destination"><a href="https://angelventures.biz/" rel="noopener">Enter Angel <span aria-hidden="true">&rarr;</span></a></p>
 </section>
+<svg class="datum" viewBox="0 0 1200 233" preserveAspectRatio="none" role="img" aria-labelledby="house-datum-title">
+<title id="house-datum-title">Angel Ventures connects its systems lab and artists lab</title>
+<path d="M600 0 V233 M0 178 H1200"/>
+<circle cx="600" cy="116.5" r="34"/><circle cx="600" cy="116.5" r="55"/><circle cx="600" cy="116.5" r="89"/>
+<circle cx="566" cy="116.5" r="55"/><circle cx="634" cy="116.5" r="55"/>
+<path d="M600 21 L509.356 178 H690.644 Z M300 191 V233 M900 191 V233"/>
+<path stroke-dasharray="3 3" d="M300 178 H509.356 M690.644 178 H900"/>
+<g class="datum-node"><circle cx="300" cy="178" r="13"/><path d="M292 178 H308 M300 170 V186"/></g>
+<g class="datum-node"><circle cx="600" cy="21" r="13"/><path d="M592 21 H608 M600 13 V29"/></g>
+<g class="datum-node"><circle cx="900" cy="178" r="13"/><path d="M892 178 H908 M900 170 V186"/></g>
+</svg>
+<div class="nodes" aria-label="Working laboratories">
 <section class="node" aria-labelledby="lab-783">
-<p class="index">02 / Infrastructure</p>
+<p class="index">02 / Systems Lab</p>
 <h2 id="lab-783">Lab 783</h2>
 <p class="short">Seven Eighty Three</p>
 <h3>Systems Architecture &amp; Steel Beams for Organizations</h3>
@@ -1069,11 +1073,11 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 <p class="destination"><a href="https://seveneightythree.com/">Enter Lab 783</a></p>
 </section>
 <section class="node" aria-labelledby="wild-lake">
-<p class="index">03 / Artists</p>
+<p class="index">03 / Artists Lab</p>
 <h2 id="wild-lake">Wild-Lake</h2>
 <p class="short">Wild Lake Studio</p>
 <h3>Artistic Direction &amp; Talent Architecture</h3>
-<p class="focus">A venture within Angel providing sovereign A&amp;R, artistic direction, and load-bearing studio containers for generational artists on fixed retainers.</p>
+<p class="focus">Angel’s artistic research and development lab, providing sovereign A&amp;R, artistic direction, and studio infrastructure for multidisciplinary artists on fixed retainers.</p>
 <p class="terms">0% IP ownership / 0% revenue share</p>
 <p class="destination"><a href="https://wildlakestudio.com/">Enter Wild-Lake</a></p>
 </section>

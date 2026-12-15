@@ -954,7 +954,9 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
  .node .destination{margin:0;padding-top:var(--s21);align-self:start}
 }
 @media(max-width:986px){
- .datum{display:block;height:var(--s89)}
+ .datum{display:none}
+ .nodes{padding-left:var(--s55)}
+ .datum-mobile{display:block;position:absolute;top:0;left:0;width:var(--s55);height:100%;border-right:var(--rule)}
  .node{padding:var(--s21)}
  .node+.node{border-left:0;border-top:var(--rule)}
  .node .terms:empty{display:none}
@@ -1065,6 +1067,12 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 <path d="M292 55 H308 M300 47 V63 M892 55 H908 M900 47 V63"/>
 </svg>
 <div class="nodes" aria-label="Working laboratories">
+<svg class="datum-mobile" viewBox="0 0 55 1200" preserveAspectRatio="none" aria-hidden="true">
+<path stroke-dasharray="3 3" d="M27.5 0 V1200"/>
+<path d="M27.5 300 C-6.5 200 -6.5 400 27.5 600 C61.5 800 61.5 1000 27.5 900 C-6.5 800 -6.5 600 27.5 600 C61.5 400 61.5 200 27.5 300"/>
+<circle cx="27.5" cy="300" r="13"/><circle cx="27.5" cy="300" r="21"/><path d="M19.5 300 H35.5 M27.5 292 V308"/>
+<circle cx="27.5" cy="900" r="13"/><circle cx="27.5" cy="900" r="21"/><path d="M19.5 900 H35.5 M27.5 892 V908"/>
+</svg>
 <section class="node" aria-labelledby="lab-783">
 <p class="index">02 / Systems Lab</p>
 <h2 id="lab-783">Lab 783</h2>

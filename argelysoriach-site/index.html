@@ -913,6 +913,7 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
 .descent{position:relative}
 .descent-void{display:grid;grid-template-rows:minmax(0,1fr);padding:21px 0;overflow:visible}
 .descent-mark{color:#FFFFFF;position:relative;z-index:1;width:calc(100% - 26px);height:100%;margin:0 auto;display:grid;grid-template-rows:repeat(2,minmax(0,1fr));mix-blend-mode:normal}
+.descent-void{overflow:hidden}
 .descent-mark .wordmark{display:block;width:100%;height:100%;overflow:visible}
 .descent-mark .ltr image{filter:brightness(0) invert(1)}
 .descent-mark .ltr{transform-box:fill-box;transform-origin:50% 50%}
@@ -920,10 +921,10 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
 .descent-pending .descent-mark{visibility:hidden}
 @media(max-width:600px){
  .descent-void{display:flex;flex-direction:column;justify-content:center;padding:55px 0 21px}
- .descent-mark{width:calc(100% - 10px);height:auto;display:block}
- .descent-mark .wordmark{height:auto;aspect-ratio:4000 / 672}
+ .descent-mark{width:calc(100% - 10px);height:100%;display:grid}
+ .descent-mark .wordmark{height:100%;aspect-ratio:auto}
  }
-@media(prefers-reduced-motion:reduce){.descent-mark .ltr{transform:none!important}.descent-pending .descent-mark{visibility:visible}}
+@media(prefers-reduced-motion:reduce){.descent-mark{display:block}.descent-mark .wordmark:first-child{height:100%}.descent-mark .wordmark:last-child{display:none}.descent-mark .ltr{transform:none!important}.descent-pending .descent-mark{visibility:visible}}
 
 
 .capital-telemetry{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s13) var(--s34)}
@@ -1177,13 +1178,52 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 <script>
 /* The name is dropped in on load. The letters tumble down, the bottom line first, hit their line, bounce and come
    to rest every which way: most lean, a few lie on their side or stand on their head. Then, in reading order, each
-   one hops up, rights itself and lands in its place, and from there the name stands still and straight. Poke a
+   one hops up, rights itself and lands in its place. Ventures then falls away and Angel fills the released space. Poke a
    letter and it answers with a gesture, then stands straight again; poke it again and it answers with the next one.
    A hop, a rock on its corners, a spin, a stretch, a turn on its axis, a shake, a throw. Each frame is drawn by the
    page itself, so the edges stay hard in motion. No motion if the system asks for less. */
 (function () {
   var root = document.documentElement, mark = document.querySelector('.descent-mark');
+  var rows = mark ? mark.querySelectorAll('svg.wordmark') : [], phase = 'arrival';
+  function finishBrand() {
+    if (rows.length < 2) return;
+    phase = 'angel';
+    mark.dataset.phase = phase;
+    mark.style.display = 'block';
+    rows[0].style.height = '100%';
+    rows[1].style.display = 'none';
+  }
+  function releaseVentures() {
+    if (phase !== 'arrival' || rows.length < 2) return;
+    phase = 'releasing';
+    mark.dataset.phase = phase;
+    var first = rows[0], second = rows[1], start = null;
+    var initial = first.getBoundingClientRect().height;
+    mark.style.display = 'block';
+    first.style.height = initial + 'px';
+    second.style.position = 'absolute';
+    second.style.top = initial + 'px';
+    second.style.left = '0';
+    second.style.height = initial + 'px';
+    second.style.pointerEvents = 'none';
+    function resolve(now) {
+      if (phase !== 'releasing') return;
+      if (start === null) start = now;
+      var elapsed = Math.max(0, now - start - 233);
+      var fall = Math.min(1, elapsed / 610);
+      second.style.transform = 'translateY(' + (fall * fall * (mark.clientHeight + initial + 55)).toFixed(2) + 'px)';
+      if (fall === 1) second.style.visibility = 'hidden';
+      var grow = Math.min(1, Math.max(0, (elapsed - 610) / 987));
+      var ease = (1 - Math.cos(Math.PI * grow)) / 2;
+      var height = mark.clientHeight;
+      first.style.height = (initial + (height - initial) * ease).toFixed(2) + 'px';
+      if (grow < 1) requestAnimationFrame(resolve);
+      else finishBrand();
+    }
+    requestAnimationFrame(resolve);
+  }
   if (!mark || !window.requestAnimationFrame || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    finishBrand();
     root.classList.remove('descent-pending');
     clearTimeout(window.monolithFallback);
     return;
@@ -1259,7 +1299,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
   });
 
   function poke(L) {
-    if (L.run) return;                                   /* a letter finishes one gesture, or the drop, before the next */
+    if (!L || L.run || phase === 'releasing') return;                                   /* a letter finishes one gesture, or the drop, before the next */
     L.run = { gesture: GESTURES[L.next], start: null };
     L.next = (L.next + 1) % GESTURES.length;
     go(L);
@@ -1279,7 +1319,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
       place(L, gs.o, pose(gs.k, t));
       return true;
     });
-    if (live.length) requestAnimationFrame(frame); else { ticking = false; dropStart = null; }
+    if (live.length) requestAnimationFrame(frame); else { ticking = false; dropStart = null; releaseVentures(); }
   }
 
   /* How a letter comes to rest after the drop, in letter heights. Most lean a little. A wild one lies on its side
@@ -1332,6 +1372,14 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
     });
   }
 
+  var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function respectMotion(event) {
+    if (!event.matches) return;
+    live = [];
+    letters.forEach(function (L) { L.g.style.transform = ''; L.run = null; });
+    finishBrand();
+  }
+  if (motion.addEventListener) motion.addEventListener('change', respectMotion);
   var played = false;
   function enter() {
     if (played) return;
@@ -1350,7 +1398,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
     });
   });
   Promise.all(decoded).then(function () {
-    if (!root.classList.contains('descent-pending')) { played = true; return; }
+    if (!root.classList.contains('descent-pending')) { played = true; finishBrand(); return; }
     requestAnimationFrame(enter);
   });
 })();

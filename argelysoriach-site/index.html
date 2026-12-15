@@ -924,7 +924,9 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
  .descent-mark{width:calc(100% - 10px);height:100%;display:grid}
  .descent-mark .wordmark{height:100%;aspect-ratio:auto}
  }
-@media(prefers-reduced-motion:reduce){.descent-mark{display:block}.descent-mark .wordmark:first-child{height:100%}.descent-mark .wordmark:last-child{display:none}.descent-mark .ltr{transform:none!important}.descent-pending .descent-mark{visibility:visible}}
+.descent-mark[data-phase="hollowing"] .wordmark:last-child path,.descent-mark[data-phase="hollow"] .wordmark:last-child path{stroke:currentColor;stroke-width:1;vector-effect:non-scaling-stroke}
+.descent-mark[data-phase="hollow"] .wordmark:last-child path{fill:none}
+@media(prefers-reduced-motion:reduce){.descent-mark .wordmark:last-child path{fill:none;stroke:currentColor;stroke-width:1;vector-effect:non-scaling-stroke}.descent-mark .ltr{transform:none!important}.descent-pending .descent-mark{visibility:visible}}
 
 
 .capital-telemetry{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s13) var(--s34)}
@@ -1178,7 +1180,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 <script>
 /* The name is dropped in on load. The letters tumble down, the bottom line first, hit their line, bounce and come
    to rest every which way: most lean, a few lie on their side or stand on their head. Then, in reading order, each
-   one hops up, rights itself and lands in its place. Ventures then falls away and Angel fills the released space. Poke a
+   one hops up, rights itself and lands in its place. Ventures then becomes a hollow outline while Angel remains solid. Poke a
    letter and it answers with a gesture, then stands straight again; poke it again and it answers with the next one.
    A hop, a rock on its corners, a spin, a stretch, a turn on its axis, a shake, a throw. Each frame is drawn by the
    page itself, so the edges stay hard in motion. No motion if the system asks for less. */
@@ -1187,37 +1189,24 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
   var rows = mark ? mark.querySelectorAll('svg.wordmark') : [], phase = 'arrival';
   function finishBrand() {
     if (rows.length < 2) return;
-    phase = 'angel';
+    phase = 'hollow';
     mark.dataset.phase = phase;
-    mark.style.display = 'block';
-    rows[0].style.height = '100%';
-    rows[1].style.display = 'none';
+    Array.prototype.forEach.call(rows[1].querySelectorAll('path'), function (path) {
+      path.style.fillOpacity = '';
+    });
   }
-  function releaseVentures() {
+  function hollowVentures() {
     if (phase !== 'arrival' || rows.length < 2) return;
-    phase = 'releasing';
+    phase = 'hollowing';
     mark.dataset.phase = phase;
-    var first = rows[0], second = rows[1], start = null;
-    var initial = first.getBoundingClientRect().height;
-    mark.style.display = 'block';
-    first.style.height = initial + 'px';
-    second.style.position = 'absolute';
-    second.style.top = initial + 'px';
-    second.style.left = '0';
-    second.style.height = initial + 'px';
-    second.style.pointerEvents = 'none';
+    var paths = rows[1].querySelectorAll('path'), start = null;
     function resolve(now) {
-      if (phase !== 'releasing') return;
+      if (phase !== 'hollowing') return;
       if (start === null) start = now;
-      var elapsed = Math.max(0, now - start - 233);
-      var fall = Math.min(1, elapsed / 610);
-      second.style.transform = 'translateY(' + (fall * fall * (mark.clientHeight + initial + 55)).toFixed(2) + 'px)';
-      if (fall === 1) second.style.visibility = 'hidden';
-      var grow = Math.min(1, Math.max(0, (elapsed - 610) / 987));
-      var ease = (1 - Math.cos(Math.PI * grow)) / 2;
-      var height = mark.clientHeight;
-      first.style.height = (initial + (height - initial) * ease).toFixed(2) + 'px';
-      if (grow < 1) requestAnimationFrame(resolve);
+      var t = Math.min(1, Math.max(0, (now - start - 233) / 610));
+      var opacity = (1 + Math.cos(Math.PI * t)) / 2;
+      Array.prototype.forEach.call(paths, function (path) { path.style.fillOpacity = opacity.toFixed(4); });
+      if (t < 1) requestAnimationFrame(resolve);
       else finishBrand();
     }
     requestAnimationFrame(resolve);
@@ -1299,7 +1288,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
   });
 
   function poke(L) {
-    if (!L || L.run || phase === 'releasing') return;                                   /* a letter finishes one gesture, or the drop, before the next */
+    if (!L || L.run || phase === 'hollowing') return;                                   /* a letter finishes one gesture, or the drop, before the next */
     L.run = { gesture: GESTURES[L.next], start: null };
     L.next = (L.next + 1) % GESTURES.length;
     go(L);
@@ -1319,7 +1308,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
       place(L, gs.o, pose(gs.k, t));
       return true;
     });
-    if (live.length) requestAnimationFrame(frame); else { ticking = false; dropStart = null; releaseVentures(); }
+    if (live.length) requestAnimationFrame(frame); else { ticking = false; dropStart = null; hollowVentures(); }
   }
 
   /* How a letter comes to rest after the drop, in letter heights. Most lean a little. A wild one lies on its side

@@ -886,13 +886,13 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
 .hub-surface .equilibrium{flex:1;display:flex;flex-direction:column;margin-bottom:0}
 .hub-surface .nodes{flex:1}
 .axis::after{display:none}
-.origin-datum{display:block;width:100%;height:var(--s233);margin-top:var(--s34)}
+.origin-datum{display:block;width:100%;max-width:610px;height:auto;aspect-ratio:300/233;margin:var(--s55) auto 0}
 .house-node{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:var(--s55);align-items:start;text-align:left;padding:var(--s55)}
 .house-node h2{max-width:10ch;font-size:var(--s55);line-height:1}
 .house-node .index{margin-bottom:var(--s21)}
 .house-node .focus{margin-bottom:var(--s21)}
 .house-node .terms{margin:0}
-@media(max-width:986px){.house-node{grid-template-columns:minmax(0,1fr);gap:var(--s34);padding:var(--s21)}.house-node h2{font-size:var(--s34)}.origin-datum{height:var(--s144)}}
+@media(max-width:986px){.house-node{grid-template-columns:minmax(0,1fr);gap:var(--s34);padding:var(--s21)}.house-node h2{font-size:var(--s34)}}
 .hub-continue{display:block;align-self:center;margin:var(--s13) 0;padding:var(--s5) var(--s13);font-size:var(--s21);line-height:var(--s34);text-decoration:none}
 .masthead{padding-right:var(--s144)}
 .hub-menu{position:fixed;right:var(--s21);top:var(--s13);z-index:10;background:var(--paper);color:var(--ink);border:var(--rule);font-size:var(--s13);line-height:var(--s21)}
@@ -1041,7 +1041,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 <header class="axis">
 <p class="index">00 / Angel</p>
 <p class="capital-thesis">An artistic practice by <a href="https://theangel.biz/">Argelys Samuel Oriach, known as The Angel</a>, taking shape in systems, studios, and ventures.</p>
-<svg class="origin-datum" viewBox="0 0 1200 233" preserveAspectRatio="none" role="img" aria-labelledby="origin-datum-title">
+<svg class="origin-datum" viewBox="450 0 300 233" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="origin-datum-title">
 <title id="origin-datum-title">The central practice descends into the house</title>
 <path d="M600 0 V233"/>
 <circle cx="600" cy="116.5" r="34"/><circle cx="600" cy="116.5" r="55"/><circle cx="600" cy="116.5" r="89"/>

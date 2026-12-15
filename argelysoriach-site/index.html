@@ -841,7 +841,8 @@ a:focus-visible{outline:var(--s2) solid var(--ink);outline-offset:var(--s5)}
 .masthead p{margin:0}
 .masthead nav{display:flex;gap:var(--s21);flex-wrap:wrap}
 .identity{margin:var(--s13) 0 var(--s21);font-size:var(--s21);line-height:var(--s34);font-weight:600}
-.axis{text-align:center;padding:var(--s55) var(--s34) 0}
+.axis{text-align:left;padding:var(--s55) var(--s34) var(--s34)}
+.axis .capital-thesis{margin-left:0;margin-right:auto}
 .axis .index{margin:0 0 var(--s21);font-size:var(--s13);line-height:var(--s21);text-transform:uppercase;font-weight:600;letter-spacing:.05em}
 h1{font-size:var(--s55);line-height:var(--s55);font-weight:800;font-stretch:110%;margin:0;letter-spacing:-.03em}
 .axis .roles{margin:var(--s21) 0 0;font-size:var(--s13);line-height:var(--s21);text-transform:uppercase;font-weight:500}
@@ -885,7 +886,11 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
 .hub-surface .equilibrium{flex:1;display:flex;flex-direction:column;margin-bottom:0}
 .hub-surface .nodes{flex:1}
 .axis::after{display:none}
-.origin-datum{display:block;width:100%;max-width:610px;height:auto;aspect-ratio:300/233;margin:var(--s55) auto 0}
+.house-datum{position:relative;height:var(--s233);border-top:var(--rule)}
+.datum-span{display:block;width:100%;height:100%}
+.house-datum .origin-datum{display:block;position:absolute;inset:0;width:377px;max-width:100%;height:100%;margin:0 auto}
+.datum-span path,.datum-span circle{fill:none;stroke:#000000;stroke-width:1;vector-effect:non-scaling-stroke}
+@media(max-width:986px){.datum-span{display:none}}
 .house-node{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s34);justify-items:center;text-align:center;padding:var(--s55)}
 .house-node h2{max-width:none;font-size:var(--s55);line-height:1}
 .house-purpose{max-width:55rem}
@@ -1042,17 +1047,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 <header class="axis">
 <p class="index">00 / Angel</p>
 <p class="capital-thesis">An artistic practice by <a href="https://theangel.biz/">Argelys Samuel Oriach, known as The Angel</a>, taking shape in systems, studios, and ventures.</p>
-<svg class="origin-datum" viewBox="450 0 300 233" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="origin-datum-title">
-<title id="origin-datum-title">The central practice and two laboratory nodes share one continuous loop</title>
-<path d="M600 0 V233"/>
-<circle cx="600" cy="116.5" r="34"/><circle cx="600" cy="116.5" r="55"/><circle cx="600" cy="116.5" r="89"/>
-<circle cx="566" cy="116.5" r="55"/><circle cx="634" cy="116.5" r="55"/>
-<path d="M600 21 L509.356 178 H690.644 Z"/>
-<circle cx="600" cy="21" r="13"/><path d="M592 21 H608 M600 13 V29"/>
-<path d="M600 116.5 C550 21 475 21 475 116.5 C475 212 550 212 600 116.5 C650 21 725 21 725 116.5 C725 212 650 212 600 116.5"/>
-<circle cx="475" cy="116.5" r="13"/><circle cx="725" cy="116.5" r="13"/>
-<path d="M467 116.5 H483 M475 108.5 V124.5 M717 116.5 H733 M725 108.5 V124.5"/>
-</svg>
+
 </header>
 <section class="equilibrium" id="laboratories" aria-label="Angel Ventures house and its two laboratories">
 <section class="node house-node" aria-labelledby="capital-umbrella">
@@ -1061,6 +1056,22 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 <p class="focus">Angel, also called Angel Ventures, is the house for the practice. It operates as a foundry, turning artistic direction and systems architecture into digital infrastructure, creative work, and ventures.</p>
 <p class="terms">ONE HOUSE // TWO WORKING LABS</p></div>
 </section>
+<div class="house-datum">
+<svg class="datum-span" viewBox="0 0 1200 233" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 178 H1200 M300 191 V233 M900 191 V233"/>
+<path stroke-dasharray="3 3" d="M300 0 V165 M900 0 V165"/>
+<circle cx="300" cy="178" r="13"/><circle cx="900" cy="178" r="13"/>
+<path d="M292 178 H308 M300 170 V186 M892 178 H908 M900 170 V186"/>
+</svg>
+<svg class="origin-datum" viewBox="450 0 300 233" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="origin-datum-title">
+<title id="origin-datum-title">The central house connects its two laboratories</title>
+<path d="M600 0 V233"/>
+<circle cx="600" cy="116.5" r="34"/><circle cx="600" cy="116.5" r="55"/><circle cx="600" cy="116.5" r="89"/>
+<circle cx="566" cy="116.5" r="55"/><circle cx="634" cy="116.5" r="55"/>
+<path d="M600 21 L509.356 178 H690.644 Z"/>
+<circle cx="600" cy="21" r="13"/><path d="M592 21 H608 M600 13 V29"/>
+</svg>
+</div>
 <div class="nodes" aria-label="Working laboratories">
 <svg class="datum-mobile" viewBox="0 0 55 1200" preserveAspectRatio="none" aria-hidden="true">
 <path stroke-dasharray="3 3" d="M27.5 0 V1200"/>

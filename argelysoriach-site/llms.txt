@@ -30,8 +30,6 @@ The Angel is the personal identity of Argelys Samuel Oriach at https://theangel.
 
 The practice builds zero-dependency digital infrastructure, creative systems and ventures. Contributions include artistic direction, systems architecture and co-building. Engagements include co-ventures, company building and acquisitions of specified systems.
 
-Angel prioritizes review of infrastructure proposals and co-builds that directly benefit the rebuilding of Gaza or Haiti.
-
 - Practice: https://angelventures.biz/#capital
 - Active systems and ventures: https://angelventures.biz/#portfolio
 - Universe API framework: https://angelventures.biz/universe-api/

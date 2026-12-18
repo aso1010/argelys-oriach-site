@@ -188,16 +188,18 @@
   "alternate_name": "Angel",
   "holding_entity": "Angel Ventures",
   "holding_url": "https://angelventures.biz/",
-  "principal_role": "Founder and Managing Principal, Angel Ventures",
+  "principal_role": "Founder and Foundry Architect, Angel Ventures",
   "personal_identity": {
     "name": "Argelys Samuel Oriach",
     "alternate_name": "The Angel",
     "@id": "https://theangel.biz/#person",
     "url": "https://theangel.biz/",
-    "role": "Founder, artist, systems architect, and managing principal of Angel Ventures",
-    "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and systems architect. He is the founder, Managing Principal, and Chief Systems Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. The Angel is his personal identity.",
+    "role": "Founder, artist, systems architect, and foundry architect of Angel Ventures",
+    "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. He founded Angel Ventures, a house and venture foundry that builds and owns its original work. The Angel is his personal identity.",
     "jobTitle": [
-      "Managing Principal and Chief Systems Architect",
+      "Foundry Architect",
+      "Systems Architect",
+      "Product Engineer",
       "Artist",
       "Writer",
       "Advisor"

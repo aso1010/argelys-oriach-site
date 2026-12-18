@@ -8,7 +8,7 @@ The Angel is the personal identity of Argelys Samuel Oriach at https://theangel.
 
 - Person: https://theangel.biz/#person
 - House: https://angelventures.biz/#organization
-- Founder and managing principal: Argelys Samuel Oriach
+- Founder and foundry architect: Argelys Samuel Oriach
 - Contact: hi@theangel.biz
 - The founder's voice, biography and essays: https://theangel.biz/
 - The house, active builds and infrastructure: https://angelventures.biz/
@@ -51,7 +51,7 @@ The optional stereo reference generates 136.10 Hz on the left and 143.93 Hz on t
 
 ## Current role and practice structure
 
-Argelys Samuel Oriach is a Brooklyn-based artist, writer, and systems architect. He is the founder, Managing Principal, and Chief Systems Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. The Angel is his personal identity.
+Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. He founded Angel Ventures, a house and venture foundry that builds and owns its original work. The Angel is his personal identity.
 
 Angel Ventures (Angel) is the house and venture foundry. Lab 783 (Seven Eighty Three) is its systems engineering engine. Wild-Lake (Wild Lake Studio) is its artists lab. BASALT (https://basalt.fm/) and Apsis (https://apsis.club/) are systems and ventures built within Angel Ventures.
 

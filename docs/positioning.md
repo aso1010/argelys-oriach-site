@@ -1,7 +1,11 @@
-# Angel / Angel Ventures positioning
+# Angel Ventures positioning
 
-Angel and Angel Ventures name the same house, artistic studio, and systems architecture practice at angelventures.biz. The Angel is founder and managing principal Argelys Samuel Oriach at theangel.biz. The house extends his sensibility and worldbuilding and operates as a foundry for digital infrastructure, creative systems, and ventures.
+Angel Ventures is the primary company name. Angel is its short name. The practice is based at https://angelventures.biz/ and operates as a house and venture foundry that builds and owns original systems, software, and standalone ventures. BASALT and Apsis are active builds.
 
-Use Angel or Angel Ventures as the brand. Use foundry as a descriptive noun in body copy. Keep the person and organization as separate canonical nodes connected by founder, worksFor and affiliation. Avoid corporate-finance framing, cash-check commitments, em dashes and invented brand variants. Lab 783 is the systems architecture engine; Wild-Lake is a venture within the house.
+Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. The Angel is his personal identity.
 
-The monolith, navigation, SVG geometry, audio generation and intake behavior are preserved. The changes affect copy and machine-readable attribution.
+Keep Person https://theangel.biz/#person separate from Organization https://angelventures.biz/#organization. Lab 783 is the systems engineering engine; Wild-Lake is the artists lab.
+
+Individual builds accept direct $25K to $50K angel or patron checks for specific shipping milestones. Describe this as support for builds.
+
+Use Foundry Architect at Angel Ventures in biographies. Shared venture footers name ANGEL VENTURES and FOUNDRY ARCHITECT: ARGELYS SAMUEL ORIACH, linking to the practice and personal site respectively. Preserve layouts, SVG geometry, audio behavior, and zero-dependency architecture.

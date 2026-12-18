@@ -1,6 +1,6 @@
 # Argelys Samuel Oriach
 
-Argelys Samuel Oriach, known as The Angel, is an artist, systems architect, advisor, and mental health advocate based in Brooklyn. He is the founder and managing principal of Angel (Angel Ventures), a house, studio, and systems architecture practice operating as a foundry for digital infrastructure, creative systems, and ventures.
+Argelys Samuel Oriach, known as The Angel, is an artist, systems architect, advisor, and mental health advocate based in Brooklyn. He is the founder and Foundry Architect at Angel Ventures (Angel), a house, studio, and systems architecture practice operating as a foundry for digital infrastructure, creative systems, and ventures.
 
 Seven Eighty Three (Lab 783) is Angel’s systems architecture engine. Wild Lake Studio (Wild-Lake) is a studio venture within Angel that guides developing and independent artists.
 

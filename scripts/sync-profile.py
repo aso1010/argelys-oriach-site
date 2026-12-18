@@ -7,11 +7,11 @@ read=lambda p:json.loads((root/p).read_text())
 write=lambda p,v:(root/p).write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
 home=(root/'index.html').read_text()
 person=read('schema/person.json')
-person['jobTitle']=['Founder and Managing Principal','Artist','Systems Architect','Advisor']
+person['jobTitle']=['Foundry Architect','Systems Architect','Product Engineer','Artist','Writer','Advisor']
 person['worksFor']={'@id':'https://angelventures.biz/#organization'}
 person['affiliation']={'@id':'https://angelventures.biz/#organization'}
-person['hasOccupation']=[{'@type':'Occupation','name':name} for name in ['Advisor','Systems Architect','Artist','Performance Artist','Artistic Director','Multidisciplinary Artist','Actor','Vocalist','Writer','Engineer','Talent Architect','Developer','Founder and Managing Principal']]
-person['description']='Argelys Samuel Oriach, known as The Angel, is an artist, systems architect, advisor, and mental health advocate. He is the founder and managing principal of Angel (Angel Ventures), a house, studio, and systems architecture practice operating as a foundry.'
+person['hasOccupation']=[{'@type':'Occupation','name':name} for name in ['Product Engineer','Advisor','Systems Architect','Artist','Performance Artist','Artistic Director','Multidisciplinary Artist','Actor','Vocalist','Writer','Engineer','Talent Architect','Developer','Foundry Architect']]
+person['description']='Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. The Angel is his personal identity.'
 person['mainEntityOfPage']={'@id':'https://theangel.biz/#page'}
 person['alternateName']=['The Angel','Sam Oriach','Argelys Oriach']
 person['homeLocation']={'@type':'Place','name':'Crown Heights, Brooklyn, New York'}
@@ -23,14 +23,14 @@ write('schema/person.json',person)
 organizations=read('schema/organizations.json')
 for org in organizations['@graph']:
  if org.get('@id')=='https://seveneightythree.com/#organization':
-  org['description']='The systems architecture engine within Angel (Angel Ventures), building zero-dependency digital infrastructure and the Universe API.'
+  org['description']='The systems architecture engine within Angel Ventures (Angel), building zero-dependency digital infrastructure and the Universe API.'
   org['parentOrganization']={'@id':'https://angelventures.biz/#organization'}
  if org.get('@id')=='https://wildlakestudio.com/#organization':
   org['name']='Wild Lake Studio';org['alternateName']='Wild-Lake'
-  org['description']='A studio venture within Angel (Angel Ventures), providing artistic direction, talent architecture, and sovereign A&R for independent artists who retain their work.'
+  org['description']='A studio venture within Angel Ventures (Angel), providing artistic direction, talent architecture, and sovereign A&R for independent artists who retain their work.'
   org['parentOrganization']={'@id':'https://angelventures.biz/#organization'}
 write('schema/organizations.json',organizations)
-website=read('schema/website.json');website['name']='Angel Ventures';website['alternateName']='Angel';website['description']='Angel, also called Angel Ventures, is a house, artistic studio, and systems architecture practice founded by Argelys Samuel Oriach, known as The Angel. It operates as a foundry for zero-dependency digital infrastructure, creative systems, and ventures.';write('schema/website.json',website)
+website=read('schema/website.json');website['name']='Angel Ventures';website['alternateName']='Angel';website['description']='Angel Ventures, also known as Angel, is a house, artistic studio, and systems architecture practice founded by Argelys Samuel Oriach, known as The Angel. It operates as a foundry for zero-dependency digital infrastructure, creative systems, and ventures.';write('schema/website.json',website)
 summary='Brooklyn-based performance artist, artistic director, and systems architect. Principal of Seven Eighty Three (Lab 783) and founder of Wild Lake Studio (Wild-Lake).'
 canonical={x['@id']:{k:v for k,v in x.items() if k!='@context'} for x in [person,website,*organizations['@graph']]}
 canonical['https://angelventures.biz/#profilepage']={'@type':'WebPage','@id':'https://angelventures.biz/#profilepage','url':'https://angelventures.biz/','name':'Angel Ventures','description':website['description']}
@@ -92,5 +92,5 @@ for path in root.rglob('*.html'):
 llms=root/'llms.txt';text=llms.read_text();text=text.replace('Systems architecture, art, and talent infrastructure.','Systems Architect & Performance Artist.')
 text=re.sub(r'\n## Biography\n.*?(?=\n## |\Z)','',text,flags=re.S)
 text=text.replace('\n## Current practice','\n## Biography\n\nPersonal biography: https://theangel.biz/#bio .\n\n## Current practice',1)
-text=text.replace('Talent architecture, structural mentorship, and development of artistic work.','A studio venture within Angel (Angel Ventures), guiding developing and independent artists. Structural stewardship, physical carrying capacity, and live production architecture.')
+text=text.replace('Talent architecture, structural mentorship, and development of artistic work.','A studio venture within Angel Ventures (Angel), guiding developing and independent artists. Structural stewardship, physical carrying capacity, and live production architecture.')
 llms.write_text(text)

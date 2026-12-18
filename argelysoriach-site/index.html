@@ -974,14 +974,14 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
  .node .terms:empty{display:none}
 }
 .venture-intake{background:#FFFFFF;color:#000000;padding:89px 34px;border-top:1px solid #000000}
-.venture-intake>.wrap{max-width:1200px;margin:auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:55px}
+.venture-intake>.wrap{max-width:1200px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:55px}
 .venture-intake .mono{font-size:13px;line-height:21px;text-transform:uppercase;letter-spacing:.06em}
 .venture-intake h2{font-size:13px;line-height:21px;margin:0 0 34px;font-weight:600}
-.venture-intake .kinds{list-style:none;margin:0 0 34px;padding:0;font-size:34px;line-height:1.3;font-weight:900;text-transform:uppercase}
-.venture-intake .kinds li+li{margin-top:8px}
-.venture-intake .kinds .mono{display:inline-block;font-weight:500;font-size:13px;line-height:21px}
+.venture-intake .kinds{list-style:none;margin:0 0 34px;padding:0;font-size:clamp(21px,1.8vw,26px);line-height:1.25;font-weight:750;text-transform:none}
+.venture-intake .kinds li+li{margin-top:34px}
+.venture-intake .kinds h3{margin:0 0 13px;font:inherit}.venture-intake .kinds .mono{display:block;margin:0;font-weight:400;font-size:16px;line-height:26px;letter-spacing:0;text-transform:none}
 .venture-intake .audience{font-size:21px;line-height:34px}.venture-intake dt{font-size:13px;line-height:21px;text-transform:uppercase;margin-bottom:8px}.venture-intake dd{margin:0}
-.venture-intake .terms{font-size:13px;line-height:21px;margin:0 0 34px}
+.venture-intake .terms{font-size:13px;line-height:21px;margin:0 0 34px}.venture-intake .avail>.terms{font-family:inherit;font-size:17px;line-height:28px;font-weight:400;text-transform:none;max-width:44ch;margin-bottom:55px}
 .venture-intake .field{margin-bottom:21px}
 .venture-intake label{display:flex;justify-content:space-between;gap:13px;margin-bottom:8px}
 .venture-intake input,.venture-intake textarea{box-sizing:border-box;display:block;width:100%;min-width:0;max-width:100%;border:1px solid #000000;border-radius:0;background:#FFFFFF;color:#000000;padding:13px;font:inherit;font-size:21px;line-height:34px}
@@ -992,7 +992,7 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
 .venture-intake .gate-msg{margin-top:21px;font-size:13px;line-height:21px}
 .sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);border:0}
 [hidden]{display:none!important}
-@media(max-width:767px){.venture-intake{padding:55px 21px}.venture-intake>.wrap{grid-template-columns:1fr;gap:55px}.venture-intake .kinds{font-size:34px}}
+@media(max-width:987px){.venture-intake{padding:55px 21px}.venture-intake>.wrap{grid-template-columns:1fr;gap:55px}.venture-intake .kinds{font-size:24px}}
 
 
 .venture-intake a{color:inherit;text-decoration:underline;text-underline-offset:3px}.venture-intake .receipt span{display:block;margin-top:8px}
@@ -1129,9 +1129,9 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
         <h2 class="mono" id="availability-h">03 // Work with Angel Ventures</h2>
         <p class="terms">Angel Ventures builds and owns original systems, software, and standalone ventures. Support a specific shipping milestone, build with us, or discuss acquiring a standalone system.</p>
         <ul class="kinds" aria-label="Engagements">
-          <li>Support a Build<br><span class="mono">Individual builds accept direct $25K to $50K angel or patron checks for specific shipping milestones. Explore <a href="https://basalt.fm/">BASALT</a> and <a href="https://apsis.club/">Apsis</a>. Funding stays tied to the next release.</span></li>
-          <li>Build with Angel Ventures<br><span class="mono">Bring a concrete system or software idea. We can define its scope, architecture, ownership, and path to a working release together.</span></li>
-          <li>Acquisitions<br><span class="mono">Discuss acquiring a standalone system or venture built within Angel Ventures, such as <a href="https://communalfoundation.org/" target="_blank" rel="noopener noreferrer">Communal Foundation</a> and its Food API specification.</span></li>
+          <li><h3>Support a Build</h3><p class="mono">Individual builds accept direct $25K to $50K angel or patron checks for specific shipping milestones. Explore <a href="https://basalt.fm/">BASALT</a> and <a href="https://apsis.club/">Apsis</a>. Funding stays tied to the next release.</p></li>
+          <li><h3>Build with Angel Ventures</h3><p class="mono">Bring a concrete system or software idea. We can define its scope, architecture, ownership, and path to a working release together.</p></li>
+          <li><h3>Acquisitions</h3><p class="mono">Discuss acquiring a standalone system or venture built within Angel Ventures, such as <a href="https://communalfoundation.org/" target="_blank" rel="noopener noreferrer">Communal Foundation</a> and its Food API specification.</p></li>
         </ul>
         <dl class="audience">
           <div><dt>Sectors</dt><dd>Physical industries · Cultural industries</dd></div>

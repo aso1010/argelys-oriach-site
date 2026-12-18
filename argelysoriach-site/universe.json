@@ -194,7 +194,17 @@
     "alternate_name": "The Angel",
     "@id": "https://theangel.biz/#person",
     "url": "https://theangel.biz/",
-    "role": "Founder, artist, systems architect, and managing principal of Angel Ventures"
+    "role": "Founder, artist, systems architect, and managing principal of Angel Ventures",
+    "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and systems architect. He is the founder, Managing Principal, and Chief Systems Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. The Angel is his personal identity.",
+    "jobTitle": [
+      "Managing Principal and Chief Systems Architect",
+      "Artist",
+      "Writer",
+      "Advisor"
+    ],
+    "worksFor": {
+      "@id": "https://angelventures.biz/#organization"
+    }
   },
   "description": "Angel Ventures, also known as Angel, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club. Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.",
   "operating_model": [

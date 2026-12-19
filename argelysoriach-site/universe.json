@@ -82,7 +82,7 @@
     "https://argelysoriach.com/"
   ],
   "principal": "Argelys Samuel Oriach",
-  "person_id": "https://theangel.biz/#person",
+  "person_id": "https://argelysoriach.com/#person",
   "website_id": "https://angelventures.biz/#website",
   "linked_nodes": [
     {
@@ -132,8 +132,8 @@
   ],
   "angel_firm": {
     "@id": "https://angelventures.biz/#organization",
-    "name": "Angel Ventures",
-    "principal_id": "https://theangel.biz/#person",
+    "name": "Angel",
+    "principal_id": "https://argelysoriach.com/#person",
     "managing_principal": "Argelys Samuel Oriach",
     "mandate": "Build zero-dependency digital infrastructure, creative systems, and ventures through artistic practice and systems architecture.",
     "url": "https://angelventures.biz/",
@@ -166,8 +166,8 @@
         "@id": "https://angelventures.biz/#literary-dramatic-ip"
       }
     ],
-    "hierarchy": "The Angel is founder Argelys Samuel Oriach. Angel Ventures and Angel name his house, studio, and systems architecture practice, operating as a foundry. Lab 783 is its infrastructure engine. Wild-Lake is a venture within the house.",
-    "alternate_name": "Angel",
+    "hierarchy": "Argelys Samuel Oriach is the founder and Foundry Architect at Angel. Angel and Angel Ventures name his house, studio, and systems architecture practice, operating as a foundry. Lab 783 is its infrastructure engine. Wild-Lake is a venture within the house.",
+    "alternate_name": "Angel Ventures",
     "model": "House, studio, and systems architecture practice",
     "contribution": "Artistic direction, systems architecture, and co-building",
     "governance": "Sovereign Ownership",
@@ -179,24 +179,25 @@
         "@id": "https://wildlakestudio.com/#organization"
       }
     ],
-    "origin": "Angel Ventures grew out of the Seven Eighty Three (Lab 783) practice.",
-    "description": "Angel Ventures, also known as Angel, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club. Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.",
-    "alternateName": "Angel",
-    "disambiguatingDescription": "Angel Ventures is the company name; Angel is its short name. The Angel is founder Argelys Samuel Oriach’s personal identity at theangel.biz. The practice is based at angelventures.biz.",
-    "@type": "Organization"
+    "origin": "Angel grew out of the Seven Eighty Three (Lab 783) practice.",
+    "description": "Angel, also known as Angel Ventures, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club. Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.",
+    "alternateName": "Angel Ventures",
+    "disambiguatingDescription": "Angel is the official company name, also known as Angel Ventures. Argelys Samuel Oriach is its founder and Foundry Architect. His personal website is argelysoriach.com.",
+    "@type": "Organization",
+    "legalName": "Angel"
   },
-  "name": "Angel Ventures",
-  "alternate_name": "Angel",
-  "holding_entity": "Angel Ventures",
+  "name": "Angel",
+  "alternate_name": "Angel Ventures",
+  "holding_entity": "Angel",
   "holding_url": "https://angelventures.biz/",
-  "principal_role": "Founder and Foundry Architect, Angel Ventures",
+  "principal_role": "Foundry Architect at Angel",
   "personal_identity": {
     "name": "Argelys Samuel Oriach",
-    "alternate_name": "The Angel",
-    "@id": "https://theangel.biz/#person",
-    "url": "https://theangel.biz/",
-    "role": "Founder, artist, systems architect, and foundry architect of Angel Ventures",
-    "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.",
+    "alternate_name": "Argelys Samuel Oriach",
+    "@id": "https://argelysoriach.com/#person",
+    "url": "https://argelysoriach.com/",
+    "role": "Founder, artist, systems architect, and foundry architect of Angel",
+    "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect at Angel, also known as Angel Ventures, a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.",
     "jobTitle": [
       "Foundry Architect",
       "Systems Architect",
@@ -206,12 +207,12 @@
       "@id": "https://angelventures.biz/#organization"
     }
   },
-  "description": "Angel Ventures, also known as Angel, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club. Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.",
+  "description": "Angel, also known as Angel Ventures, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club. Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.",
   "operating_model": [
     "House and artistic studio",
     "Systems architecture practice",
     "Operates as a foundry for systems and ventures"
   ],
-  "entity_name": "Angel Ventures",
-  "principal_index": "https://theangel.biz/"
+  "entity_name": "Angel",
+  "principal_index": "https://argelysoriach.com/"
 }

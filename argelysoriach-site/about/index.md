@@ -1,6 +1,6 @@
 # Argelys Samuel Oriach
 
-Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.
+Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect at Angel, also known as Angel Ventures, a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.
 
 Born in the Dominican Republic to a housekeeper and a facility maintainer, he learned in adulthood that his mother was a writer and his father a musician, though neither pursued their craft. His structural impulse showed up at eleven, when he taught himself 3D design software to draft his parents' dream home. An architect later used that file for construction. In the wake of the 2008 financial crash, he applied to Phillips Academy Andover to consciously design the conditions of his own life.
 
@@ -12,4 +12,4 @@ Inside Angel, he runs two core engines. Wild Lake Studio (Wild-Lake) scouts and 
 
 As a writer, he brings the same somatic rigor to a maximalist, stream-of-consciousness style. He is the author of the digital short This Is Not a Love Story, written as a screenplay in prose form, and is currently writing a pilot, a one-act play, and his debut hybrid collection, Graduation. He lives and works in New York.
 
-[Personal website](https://theangel.biz/) · [Angel Ventures](https://angelventures.biz/)
+[Personal website](https://argelysoriach.com/) · [Angel](https://angelventures.biz/)

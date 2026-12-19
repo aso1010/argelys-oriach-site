@@ -3,9 +3,9 @@
   "@graph": [
     {
       "@type": "CreativeWork",
-      "@id": "https://theangel.biz/banana-republic/#work",
+      "@id": "https://argelysoriach.com/banana-republic/#work",
       "name": "Banana Republic, Rebrand Concept",
-      "url": "https://theangel.biz/banana-republic/",
+      "url": "https://argelysoriach.com/banana-republic/",
       "description": "An independent, speculative rebrand concept for the clothing retailer Banana Republic. The wordmark is wayward: every letter leaves the line, and the one R in the name is cut. Includes a re-architected homepage. Not affiliated with Banana Republic or Gap Inc.",
       "creativeWorkStatus": "Concept",
       "genre": [
@@ -17,7 +17,7 @@
         "name": "Banana Republic"
       },
       "author": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "isPartOf": {
         "@id": "https://angelventures.biz/#website"
@@ -32,7 +32,7 @@
       "url": "https://thisisnotalovestory.net/",
       "sameAs": "https://angelventures.biz/this-is-not-a-love-story-yankees/",
       "author": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "publisher": {
         "@id": "https://seveneightythree.com/#organization"
@@ -63,7 +63,7 @@
         "Infrastructure designed to compound rather than extract"
       ],
       "author": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "isPartOf": {
         "@id": "https://angelventures.biz/#website"
@@ -72,13 +72,13 @@
     },
     {
       "@type": "BlogPosting",
-      "@id": "https://theangel.biz/beauty-salon/#the-messiness-of-becoming",
+      "@id": "https://argelysoriach.com/beauty-salon/#the-messiness-of-becoming",
       "headline": "The Messiness of Becoming",
       "name": "The Messiness of Becoming",
-      "url": "https://theangel.biz/beauty-salon/",
+      "url": "https://argelysoriach.com/beauty-salon/",
       "description": "An essay on migration, identity, and finding a voice between cultures, homes, and creative forms.",
       "author": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "publisher": {
         "@id": "https://seveneightythree.com/#organization"
@@ -86,7 +86,7 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Beauty Salon",
-        "url": "https://theangel.biz/beauty-salon/"
+        "url": "https://argelysoriach.com/beauty-salon/"
       },
       "inLanguage": "en"
     },
@@ -99,13 +99,13 @@
       "operatingSystem": "Web, REST API",
       "description": "Deterministic 7.83 Hz acoustic calibration engine, PCM WAV mastering console, and real-time broadcast tuner developed within Seven Eighty Three.",
       "creator": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "publisher": {
         "@id": "https://seveneightythree.com/#organization"
       },
       "author": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "sourceOrganization": {
         "@id": "https://seveneightythree.com/#organization"
@@ -121,7 +121,7 @@
       "applicationCategory": "SocialNetworkingApplication",
       "description": "Zero-commission direct-to-fan publishing and live broadcast architecture featuring Apogee and Perigee fan brackets.",
       "creator": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       }
     },
     {
@@ -135,7 +135,7 @@
       "creativeWorkStatus": "In progress",
       "description": "Forthcoming debut autofiction novel and hybrid collection by Argelys Samuel Oriach.",
       "author": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       }
     },
     {
@@ -145,7 +145,7 @@
       "url": "https://thisisnotalovestory.net/",
       "description": "This Is Not a Love Story (Yankees), the forthcoming hybrid collection Graduation, a one-act play, and a pilot.",
       "author": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "hasPart": [
         {
@@ -168,7 +168,7 @@
       "name": "One-act play",
       "creativeWorkStatus": "In progress",
       "author": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       }
     },
     {
@@ -177,36 +177,35 @@
       "name": "Television pilot",
       "creativeWorkStatus": "In progress",
       "author": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       }
     },
     {
       "@type": "Organization",
       "@id": "https://angelventures.biz/#organization",
-      "name": "Angel Ventures",
-      "legalName": "Angel Ventures",
-      "alternateName": "Angel",
+      "name": "Angel",
+      "legalName": "Angel",
+      "alternateName": "Angel Ventures",
       "url": "https://angelventures.biz/",
       "email": "hi@theangel.biz",
       "founder": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
-      "disambiguatingDescription": "Angel Ventures is the company name; Angel is its short name. The Angel is founder Argelys Samuel Oriach’s personal identity at theangel.biz. The practice is based at angelventures.biz.",
-      "description": "Angel Ventures, also known as Angel, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club. Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.",
+      "disambiguatingDescription": "Angel is the official company name, also known as Angel Ventures. Argelys Samuel Oriach is its founder and Foundry Architect. His personal website is argelysoriach.com.",
+      "description": "Angel, also known as Angel Ventures, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club. Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.",
       "mainEntityOfPage": {
         "@id": "https://angelventures.biz/#profilepage"
       }
     },
     {
       "@type": "Person",
-      "@id": "https://theangel.biz/#person",
+      "@id": "https://argelysoriach.com/#person",
       "name": "Argelys Samuel Oriach",
       "alternateName": [
-        "The Angel",
         "Sam Oriach",
         "Argelys Oriach"
       ],
-      "url": "https://theangel.biz/",
+      "url": "https://argelysoriach.com/",
       "jobTitle": [
         "Foundry Architect",
         "Systems Architect",
@@ -218,9 +217,9 @@
       "affiliation": {
         "@id": "https://angelventures.biz/#organization"
       },
-      "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.",
+      "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect at Angel, also known as Angel Ventures, a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.",
       "mainEntityOfPage": {
-        "@id": "https://theangel.biz/#page"
+        "@id": "https://argelysoriach.com/#page"
       }
     }
   ]

@@ -6,13 +6,13 @@
   "name": "Who is Argelys Oriach? | Argelys Samuel Oriach",
   "description": "A first-party biography of Argelys Samuel Oriach: systems architect, performance artist, and artistic director.",
   "mainEntity": {
-    "@id": "https://theangel.biz/#person"
+    "@id": "https://argelysoriach.com/#person"
   },
   "author": {
-    "@id": "https://theangel.biz/#person"
+    "@id": "https://argelysoriach.com/#person"
   },
   "publisher": {
-    "@id": "https://theangel.biz/#person"
+    "@id": "https://argelysoriach.com/#person"
   },
   "isPartOf": {
     "@id": "https://angelventures.biz/#website"

@@ -1,6 +1,6 @@
 # Personal / firm link audit
 
-Personal editorial, CV, portfolio and archive routes now live at theangel.biz. Angel Ventures keeps the foundry homepage, portfolio ledger, framework and venture intake. Personal page trees on the firm host redirect permanently to the same path at theangel.biz, preserving query strings.
+Personal editorial, CV, portfolio and archive routes now live at argelysoriach.com. Angel keeps the foundry homepage, portfolio ledger, framework and venture intake. Personal page trees on the firm host redirect permanently to the same path at argelysoriach.com, preserving query strings.
 
 Moved: beauty-salon, cv, portfolio, archive, ethos, nothing-artist, matter-and-body-architecture, mad-matter, sovereignty, banana-republic, community-presentation.
 

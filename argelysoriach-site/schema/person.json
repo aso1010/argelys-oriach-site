@@ -1,17 +1,16 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": "https://theangel.biz/#person",
+  "@id": "https://argelysoriach.com/#person",
   "name": "Argelys Samuel Oriach",
   "alternateName": [
-    "The Angel",
     "Sam Oriach",
     "Argelys Oriach"
   ],
   "givenName": "Argelys",
   "additionalName": "Samuel",
   "familyName": "Oriach",
-  "url": "https://theangel.biz/",
+  "url": "https://argelysoriach.com/",
   "email": "hi@theangel.biz",
   "jobTitle": [
     "Foundry Architect",
@@ -80,7 +79,7 @@
       "name": "Product Engineer"
     }
   ],
-  "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.",
+  "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect at Angel, also known as Angel Ventures, a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.",
   "birthDate": "1993-08-29T15:45:00-04:00",
   "birthPlace": {
     "@type": "Place",
@@ -165,7 +164,7 @@
     "https://www.instagram.com/thegothamgay/"
   ],
   "mainEntityOfPage": {
-    "@id": "https://theangel.biz/#page"
+    "@id": "https://argelysoriach.com/#page"
   },
   "homeLocation": {
     "@type": "Place",

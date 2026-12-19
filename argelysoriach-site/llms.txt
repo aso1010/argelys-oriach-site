@@ -1,22 +1,22 @@
-# Angel Ventures / Angel
+# Angel / Angel
 
-Angel Ventures, also known as Angel, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club. Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.
+Angel, also known as Angel Ventures, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club. Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.
 
 ## The artist and the house
 
-The Angel is the personal identity of Argelys Samuel Oriach at https://theangel.biz/ . Angel Ventures and Angel name the same house and venture foundry at https://angelventures.biz/ . It builds and owns original systems, software, and standalone ventures, including BASALT (https://basalt.fm/) and Apsis (https://apsis.club/). Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.
+Argelys Samuel Oriach’s personal site is https://argelysoriach.com/. Angel and Angel Ventures name the same house and venture foundry at https://angelventures.biz/ . It builds and owns original systems, software, and standalone ventures, including BASALT (https://basalt.fm/) and Apsis (https://apsis.club/). Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.
 
-- Person: https://theangel.biz/#person
+- Person: https://argelysoriach.com/#person
 - House: https://angelventures.biz/#organization
 - Founder and foundry architect: Argelys Samuel Oriach
 - Contact: hi@theangel.biz
-- The founder's voice, biography and essays: https://theangel.biz/
+- The founder's voice, biography and essays: https://argelysoriach.com/
 - The house, active builds and infrastructure: https://angelventures.biz/
 
 ## Engine, studio and active work
 
-- Lab 783 (Seven Eighty Three): https://seveneightythree.com/ . Angel Ventures' systems architecture engine. Angel grew out of this practice.
-- Wild-Lake (Wild Lake Studio): https://wildlakestudio.com/ . A studio venture within Angel Ventures providing artistic direction, talent architecture and sovereign A&R. Artists retain their work; engagements use fixed retainers or project fees with 0% IP ownership and 0% revenue share.
+- Lab 783 (Seven Eighty Three): https://seveneightythree.com/ . Angel' systems architecture engine. Angel grew out of this practice.
+- Wild-Lake (Wild Lake Studio): https://wildlakestudio.com/ . A studio venture within Angel providing artistic direction, talent architecture and sovereign A&R. Artists retain their work; engagements use fixed retainers or project fees with 0% IP ownership and 0% revenue share.
 - BASALT: https://basalt.fm/ . Audio calibration, lossless mastering and live broadcasting. Radio: https://basalt.fm/radio . Specification: https://basalt.fm/spec .
 - Apsis: https://apsis.club/ . Zero-commission publishing and live broadcasting with Apogee and Perigee patronage tiers.
 - Bullpen: https://bullpen.vip/ . Baseball coaching and swing telemetry, cofounded with Jordy Oriach.
@@ -26,9 +26,9 @@ The Angel is the personal identity of Argelys Samuel Oriach at https://theangel.
 - Pogo: https://pogo.vet/ . Canine lineage verification and audio tools.
 - This Is Not a Love Story (Yankees): https://thisisnotalovestory.net/ . A digital short written as a screenplay in prose form.
 
-## Work with Angel Ventures
+## Work with Angel
 
-Angel Ventures builds and owns original systems, software, and standalone ventures. Work with Angel Ventures through direct milestone support for individual builds, collaboration on a concrete system or software idea, or acquisition of a standalone system or venture. Individual builds accept direct $25K to $50K angel or patron checks for specific shipping milestones. BASALT (https://basalt.fm/) and Apsis (https://apsis.club/) are active builds.
+Angel builds and owns original systems, software, and standalone ventures. Work with Angel through direct milestone support for individual builds, collaboration on a concrete system or software idea, or acquisition of a standalone system or venture. Individual builds accept direct $25K to $50K angel or patron checks for specific shipping milestones. BASALT (https://basalt.fm/) and Apsis (https://apsis.club/) are active builds.
 
 - Practice: https://angelventures.biz/#capital
 - Active systems and ventures: https://angelventures.biz/#portfolio
@@ -44,15 +44,15 @@ Angel Ventures builds and owns original systems, software, and standalone ventur
 - https://angelventures.biz/schema/works.json
 - https://angelventures.biz/schema/deployments.json
 - https://angelventures.biz/sitemap.xml
-- https://theangel.biz/universe.json
-- https://theangel.biz/schema/biography.json
+- https://argelysoriach.com/universe.json
+- https://argelysoriach.com/schema/biography.json
 
 The optional stereo reference generates 136.10 Hz on the left and 143.93 Hz on the right, a 7.83 Hz difference. It starts only through user action.
 
 ## Current role and practice structure
 
-Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.
+Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect at Angel, also known as Angel Ventures, a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.
 
-Angel Ventures (Angel) is the house and venture foundry. Lab 783 (Seven Eighty Three) is its systems engineering engine. Wild-Lake (Wild Lake Studio) is its artists lab. BASALT (https://basalt.fm/) and Apsis (https://apsis.club/) are systems and ventures built within Angel Ventures.
+Angel, also known as Angel Ventures is the house and venture foundry. Lab 783 (Seven Eighty Three) is its systems engineering engine. Wild-Lake (Wild Lake Studio) is its artists lab. BASALT (https://basalt.fm/) and Apsis (https://apsis.club/) are systems and ventures built within Angel.
 
-Canonical biography: https://theangel.biz/#bio . Canonical practice: https://angelventures.biz/ .
+Canonical biography: https://argelysoriach.com/#bio . Canonical practice: https://angelventures.biz/ .

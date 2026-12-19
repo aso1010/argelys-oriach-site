@@ -10,9 +10,9 @@
         "783"
       ],
       "url": "https://seveneightythree.com/",
-      "description": "The infrastructure engine of Angel Ventures, building zero-dependency digital systems, turnkey companies, and the Universe API.",
+      "description": "The infrastructure engine of Angel, building zero-dependency digital systems, turnkey companies, and the Universe API.",
       "founder": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "subOrganization": [
         {
@@ -32,9 +32,9 @@
       "name": "Wild Lake Studio",
       "legalName": "Wild Lake Studio",
       "url": "https://wildlakestudio.com/",
-      "description": "A venture within Angel Ventures providing artistic direction, talent architecture, and sovereign A&R for independent artists on fixed retainers with 0% IP ownership and 0% revenue share.",
+      "description": "A venture within Angel providing artistic direction, talent architecture, and sovereign A&R for independent artists on fixed retainers with 0% IP ownership and 0% revenue share.",
       "founder": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "alternateName": "Wild-Lake",
       "parentOrganization": {
@@ -55,7 +55,7 @@
       },
       "founder": [
         {
-          "@id": "https://theangel.biz/#person"
+          "@id": "https://argelysoriach.com/#person"
         },
         {
           "@type": "Person",
@@ -202,12 +202,12 @@
     {
       "@type": "Organization",
       "@id": "https://angelventures.biz/#organization",
-      "name": "Angel Ventures",
+      "name": "Angel",
       "url": "https://angelventures.biz/",
-      "description": "Angel Ventures, also known as Angel, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club. Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.",
+      "description": "Angel, also known as Angel Ventures, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club. Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.",
       "foundingDate": "2026",
       "founder": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "location": {
         "@type": "Place",
@@ -258,10 +258,10 @@
       "subjectOf": {
         "@id": "https://angelventures.biz/#profilepage"
       },
-      "legalName": "Angel Ventures",
-      "alternateName": "Angel",
+      "legalName": "Angel",
+      "alternateName": "Angel Ventures",
       "email": "hi@theangel.biz",
-      "disambiguatingDescription": "Angel Ventures is the company name; Angel is its short name. The Angel is founder Argelys Samuel Oriach’s personal identity at theangel.biz. The practice is based at angelventures.biz.",
+      "disambiguatingDescription": "Angel is the official company name, also known as Angel Ventures. Argelys Samuel Oriach is its founder and Foundry Architect. His personal website is argelysoriach.com.",
       "mainEntityOfPage": {
         "@id": "https://angelventures.biz/#profilepage"
       }
@@ -271,18 +271,17 @@
       "@id": "https://retentionrail.io/#organization",
       "name": "Retention Rail",
       "url": "https://retentionrail.io/",
-      "description": "Post-sale net dollar retention and recurring revenue infrastructure. Angel Ventures holds a 50% equity position."
+      "description": "Post-sale net dollar retention and recurring revenue infrastructure. Angel holds a 50% equity position."
     },
     {
       "@type": "Person",
-      "@id": "https://theangel.biz/#person",
+      "@id": "https://argelysoriach.com/#person",
       "name": "Argelys Samuel Oriach",
       "alternateName": [
-        "The Angel",
         "Sam Oriach",
         "Argelys Oriach"
       ],
-      "url": "https://theangel.biz/",
+      "url": "https://argelysoriach.com/",
       "jobTitle": [
         "Foundry Architect",
         "Systems Architect",
@@ -294,9 +293,9 @@
       "affiliation": {
         "@id": "https://angelventures.biz/#organization"
       },
-      "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.",
+      "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect at Angel, also known as Angel Ventures, a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.",
       "mainEntityOfPage": {
-        "@id": "https://theangel.biz/#page"
+        "@id": "https://argelysoriach.com/#page"
       }
     }
   ]

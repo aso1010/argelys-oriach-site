@@ -1,8 +1,8 @@
 # Cross-property identity audit
 
-Current role: Foundry Architect at Angel Ventures. Functions: systems architecture and product engineering. Company: Angel Ventures, short name Angel. The Angel remains the personal identity.
+Current role: Foundry Architect at Angel. Functions: systems architecture and product engineering. Company: Angel, longhand Angel Ventures. Argelys Samuel Oriach remains the personal identity.
 
-The audit covers all 18 accessible repositories, including child pages, shared footers, uppercase text, metadata, JSON-LD, crawler indexes, frozen registries, generator sources, and tracked compiled pages. Personal links point to theangel.biz; company links point to angelventures.biz.
+The audit covers all 18 accessible repositories, including child pages, shared footers, uppercase text, metadata, JSON-LD, crawler indexes, frozen registries, generator sources, and tracked compiled pages. Personal links point to argelysoriach.com; company links point to angelventures.biz.
 
 | Repository | Updated files |
 | --- | ---: |

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4.166.0/config-schema.json",
+  "name": "argelysoriach",
+  "pages_build_output_dir": "./argelysoriach-site",
+  "compatibility_date": "2026-11-23",
+  "services": [
+    {
+      "binding": "PERSONAL_SITE",
+      "service": "the-angel"
+    }
+  ]
+}

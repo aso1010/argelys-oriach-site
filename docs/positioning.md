@@ -1,11 +1,9 @@
-# Angel Ventures positioning
+# Angel positioning
 
-Angel Ventures is the primary company name. Angel is its short name. The practice is based at https://angelventures.biz/ and operates as a house and venture foundry that builds and owns original systems, software, and standalone ventures. BASALT and Apsis are active builds.
+Angel is the official company name. Use “Angel, also known as Angel Ventures,” when introducing its longhand. The company is a house and venture foundry that builds and owns original systems, software, and standalone ventures at https://angelventures.biz/.
 
-Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. The Angel is his personal identity.
+Argelys Samuel Oriach is Foundry Architect at Angel, working as a systems architect and product engineer. His personal site is https://argelysoriach.com/ and his canonical biography is https://argelysoriach.com/#bio. Use his name as his personal identity.
 
-Keep Person https://theangel.biz/#person separate from Organization https://angelventures.biz/#organization. Lab 783 is the systems engineering engine; Wild-Lake is the artists lab.
+Canonical Person: https://argelysoriach.com/#person. Canonical Organization: https://angelventures.biz/#organization. Company name: Angel. Company alternateName: Angel Ventures. Lab 783 is the systems engineering engine; Wild-Lake is the artists lab. BASALT and Apsis are active builds.
 
-Individual builds accept direct $25K to $50K angel or patron checks for specific shipping milestones. Describe this as support for builds.
-
-Use Foundry Architect at Angel Ventures in biographies. Shared venture footers name ANGEL VENTURES and FOUNDRY ARCHITECT: ARGELYS SAMUEL ORIACH, linking to the practice and personal site respectively. Preserve layouts, SVG geometry, audio behavior, and zero-dependency architecture.
+Shared venture footers name ANGEL and FOUNDRY ARCHITECT: ARGELYS SAMUEL ORIACH. Company links point to angelventures.biz; personal and founder links point to argelysoriach.com. Link previews use Angel for the company and Argelys Samuel Oriach for the person. Preserve ownership fractions, financial terms, creative work, artwork, layouts and audio behavior.

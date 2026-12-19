@@ -3,15 +3,15 @@
   "@type": "Organization",
   "@id": "https://angelventures.biz/#website",
   "url": "https://angelventures.biz/",
-  "name": "Angel Ventures",
-  "description": "Angel Ventures (Angel) is a house, artistic studio, and systems architecture practice. Founded by The Angel, Argelys Samuel Oriach, it operates as a foundry for infrastructure, creative systems, and ventures.",
+  "name": "Angel",
+  "description": "Angel, also known as Angel Ventures is a house, artistic studio, and systems architecture practice. Founded by Argelys Samuel Oriach, Argelys Samuel Oriach, it operates as a foundry for infrastructure, creative systems, and ventures.",
   "about": {
-    "@id": "https://theangel.biz/#person"
+    "@id": "https://argelysoriach.com/#person"
   },
   "publisher": {
     "@id": "https://angelventures.biz/#organization"
   },
   "alternateName": "Angel",
   "inLanguage": "en-US",
-  "disambiguatingDescription": "Angel Ventures is the company name; Angel is its short name. The practice is based at angelventures.biz. The Angel is the personal identity of founder Argelys Samuel Oriach at theangel.biz."
+  "disambiguatingDescription": "Angel is the official company name; Angel Ventures is its longhand. The practice is based at angelventures.biz. Argelys Samuel Oriach’s personal website is argelysoriach.com."
 }

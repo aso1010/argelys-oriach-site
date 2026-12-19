@@ -11,9 +11,9 @@ person['jobTitle']=['Foundry Architect','Systems Architect','Product Engineer','
 person['worksFor']={'@id':'https://angelventures.biz/#organization'}
 person['affiliation']={'@id':'https://angelventures.biz/#organization'}
 person['hasOccupation']=[{'@type':'Occupation','name':name} for name in ['Product Engineer','Advisor','Systems Architect','Artist','Performance Artist','Artistic Director','Multidisciplinary Artist','Actor','Vocalist','Writer','Engineer','Talent Architect','Developer','Foundry Architect']]
-person['description']='Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.'
-person['mainEntityOfPage']={'@id':'https://theangel.biz/#page'}
-person['alternateName']=['The Angel','Sam Oriach','Argelys Oriach']
+person['description']='Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect at Angel, also known as Angel Ventures, a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.'
+person['mainEntityOfPage']={'@id':'https://argelysoriach.com/#page'}
+person['alternateName']=['Sam Oriach','Argelys Oriach']
 person['homeLocation']={'@type':'Place','name':'Crown Heights, Brooklyn, New York'}
 person['hasCredential']={'@type':'EducationalOccupationalCredential','name':'Bachelor’s degree in English','credentialCategory':'Bachelor’s degree','recognizedBy':{'@type':'CollegeOrUniversity','name':'Wesleyan University'}}
 if not any(x.get('name')=='Northwestern University' for x in person['alumniOf']):
@@ -23,17 +23,17 @@ write('schema/person.json',person)
 organizations=read('schema/organizations.json')
 for org in organizations['@graph']:
  if org.get('@id')=='https://seveneightythree.com/#organization':
-  org['description']='The systems architecture engine within Angel Ventures (Angel), building zero-dependency digital infrastructure and the Universe API.'
+  org['description']='The systems architecture engine within Angel, also known as Angel Ventures, building zero-dependency digital infrastructure and the Universe API.'
   org['parentOrganization']={'@id':'https://angelventures.biz/#organization'}
  if org.get('@id')=='https://wildlakestudio.com/#organization':
   org['name']='Wild Lake Studio';org['alternateName']='Wild-Lake'
-  org['description']='A studio venture within Angel Ventures (Angel), providing artistic direction, talent architecture, and sovereign A&R for independent artists who retain their work.'
+  org['description']='A studio venture within Angel, also known as Angel Ventures, providing artistic direction, talent architecture, and sovereign A&R for independent artists who retain their work.'
   org['parentOrganization']={'@id':'https://angelventures.biz/#organization'}
 write('schema/organizations.json',organizations)
-website=read('schema/website.json');website['name']='Angel Ventures';website['alternateName']='Angel';website['description']='Angel Ventures, also known as Angel, is a house, artistic studio, and systems architecture practice founded by Argelys Samuel Oriach, known as The Angel. It operates as a foundry for zero-dependency digital infrastructure, creative systems, and ventures.';write('schema/website.json',website)
-summary='Brooklyn-based performance artist, artistic director, and systems architect. Principal of Seven Eighty Three (Lab 783) and founder of Wild Lake Studio (Wild-Lake).'
+website=read('schema/website.json');website['name']='Angel';website['alternateName']='Angel Ventures';website['description']='Angel, also known as Angel Ventures, is a house, artistic studio, and systems architecture practice founded by Argelys Samuel Oriach. It operates as a foundry for zero-dependency digital infrastructure, creative systems, and ventures.';write('schema/website.json',website)
+summary='Brooklyn-based artist, writer, and Foundry Architect at Angel, working as a systems architect and product engineer.'
 canonical={x['@id']:{k:v for k,v in x.items() if k!='@context'} for x in [person,website,*organizations['@graph']]}
-canonical['https://angelventures.biz/#profilepage']={'@type':'WebPage','@id':'https://angelventures.biz/#profilepage','url':'https://angelventures.biz/','name':'Angel Ventures','description':website['description']}
+canonical['https://angelventures.biz/#profilepage']={'@type':'WebPage','@id':'https://angelventures.biz/#profilepage','url':'https://angelventures.biz/','name':'Angel','description':website['description']}
 story=next(w for w in read('schema/works.json')['@graph'] if w.get('name')=='This Is Not a Love Story (Yankees)')
 canonical.update({node['@id']:node for node in read('schema/works.json')['@graph'] if node.get('@type') in ['SoftwareApplication','WebApplication']})
 def sync(x):
@@ -65,7 +65,7 @@ def sync_deployments(data,relative_path):
  page_id='https://angelventures.biz/#profilepage' if relative_path=='index.html' else 'https://angelventures.biz/practice/#page'
  page=next((node for node in graph if node.get('@id')==page_id),None)
  if page is None:
-  page={'@type':'WebPage','@id':page_id,'url':'https://angelventures.biz/practice/','name':'Writing & Practice | Angel Ventures','isPartOf':{'@id':'https://angelventures.biz/#website'}}
+  page={'@type':'WebPage','@id':page_id,'url':'https://angelventures.biz/practice/','name':'Writing & Practice | Angel','isPartOf':{'@id':'https://angelventures.biz/#website'}}
   graph.append(page)
  page['mentions']=refs
  parts=page.get('hasPart',[])
@@ -91,6 +91,6 @@ for path in root.rglob('*.html'):
  if result!=source:path.write_text(result)
 llms=root/'llms.txt';text=llms.read_text();text=text.replace('Systems architecture, art, and talent infrastructure.','Systems Architect & Performance Artist.')
 text=re.sub(r'\n## Biography\n.*?(?=\n## |\Z)','',text,flags=re.S)
-text=text.replace('\n## Current practice','\n## Biography\n\nPersonal biography: https://theangel.biz/#bio .\n\n## Current practice',1)
-text=text.replace('Talent architecture, structural mentorship, and development of artistic work.','A studio venture within Angel Ventures (Angel), guiding developing and independent artists. Structural stewardship, physical carrying capacity, and live production architecture.')
+text=text.replace('\n## Current practice','\n## Biography\n\nPersonal biography: https://argelysoriach.com/#bio .\n\n## Current practice',1)
+text=text.replace('Talent architecture, structural mentorship, and development of artistic work.','A studio venture within Angel, also known as Angel Ventures, guiding developing and independent artists. Structural stewardship, physical carrying capacity, and live production architecture.')
 llms.write_text(text)

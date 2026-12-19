@@ -1,49 +1,15 @@
 # Argelys Samuel Oriach
 
-Argelys Samuel Oriach, known as The Angel, is an artist, systems architect, advisor, and mental health advocate based in Brooklyn. He is the founder and Foundry Architect at Angel Ventures (Angel), a house, studio, and systems architecture practice operating as a foundry for digital infrastructure, creative systems, and ventures.
+Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.
 
-Seven Eighty Three (Lab 783) is Angel’s systems architecture engine. Wild Lake Studio (Wild-Lake) is a studio venture within Angel that guides developing and independent artists.
+Born in the Dominican Republic to a housekeeper and a facility maintainer, he learned in adulthood that his mother was a writer and his father a musician, though neither pursued their craft. His structural impulse showed up at eleven, when he taught himself 3D design software to draft his parents' dream home. An architect later used that file for construction. In the wake of the 2008 financial crash, he applied to Phillips Academy Andover to consciously design the conditions of his own life.
 
-## Early life and education
+A method actor trained in the Alexander Technique, he spent the next sixteen years treating his body, voice, and daily life as a single structural instrument. In 2010, he played Nick in a stage adaptation of The Handmaid's Tale at Northwestern University's Cherubs theatre program. He went on to earn a bachelor's degree in English from Wesleyan University, studying studio art and critical theory alongside it.
 
-Born in the Dominican Republic, Oriach was raised by a housekeeper and a facility maintainer, and learned in adulthood that his mother was a writer and his father a musician, though neither pursued their craft. By his own account, he taught himself 3D design software at age eleven to draft a house for his parents.
+That foundation fueled twelve years building organic growth systems and directing brand strategy, including serving as Cynthia Nixon's social media manager for her 2018 New York gubernatorial campaign. But he approached those corporate roles as an undercover durational performance: a way to build himself out of poverty while auditing how complex systems scale from the inside out. That cycle recently closed with a return to his body, breath, and voice.
 
-He attended Phillips Academy Andover and, in 2010, the National High School Institute (Cherubs) theatre program at Northwestern University, where he played Nick in a stage adaptation of *The Handmaid’s Tale*.
+Inside Angel, he runs two core engines. Wild Lake Studio (Wild-Lake) scouts and develops multidisciplinary artists, offering them his undivided attention. Seven Eighty Three (Lab 783) handles systems architecture. Through Lab 783, he built BASALT, a deterministic 7.83 Hz acoustic calibration engine for lossless masters and live streams, and Apsis, a zero-commission publishing system. He also cofounded Bullpen, a baseball coaching and swing lab, with his brother, player-coach Jordy Oriach.
 
-He obtained a bachelor’s degree in English from Wesleyan University, with coursework in studio art and critical theory. He identifies his senior thesis as *Breaking the circle of the plantation: Violence, affect and the ephemeral in Junot Díaz’s Afro-Caribbean literary imagination*, an examination of *The Brief Wondrous Life of Oscar Wao* through queer theory, performance studies, affect studies, and critical race theory. He also describes being initiated into the Eclectic Society, producing live shows and organizing cultural space there, and singing with the Ebony Singers.
+As a writer, he brings the same somatic rigor to a maximalist, stream-of-consciousness style. He is the author of the digital short This Is Not a Love Story, written as a screenplay in prose form, and is currently writing a pilot, a one-act play, and his debut hybrid collection, Graduation. He lives and works in New York.
 
-## Career
-
-Oriach worked in growth and brand marketing for about twelve years. He served as social media manager for Cynthia Nixon’s 2018 campaign for governor of New York. His [CV](/cv/) lists roles as Director of Marketing at VinePair, Lead, Brand Voice & Content Strategy at Kickstarter, and Lead, Organic Growth & AI Modernization at CookUnity.
-
-He has described these corporate roles as an undercover durational performance: a calculated effort to build his life out of poverty while studying how complex systems scale from the inside out. He says that performance cycle has closed with a return to his body, breath, and voice.
-
-## Laboratories
-
-For fifteen years, he guided independent multidisciplinary artists, building the live production and physical carrying capacity that became Wild Lake Studio (Wild-Lake). Wild-Lake operates as a research laboratory inside Seven Eighty Three (Lab 783), a venture foundry that builds infrastructure and whole companies. Inside Lab 783, he architected BASALT, a deterministic 7.83 Hz acoustic calibration engine for lossless masters and live streams, and Apsis, a zero-commission publishing system built on universal Apogee and Perigee patronage tiers. He also cofounded Bullpen, a baseball coaching and swing lab, with his brother, player-coach Jordy Oriach. He also advises founders.
-
-[Seven Eighty Three](https://seveneightythree.com/) engineers automated infrastructure for executive leadership. [Wild Lake Studio](https://wildlakestudio.com/) formalizes what Oriach describes as a fifteen-year independent practice of guiding twelve or more developing and independent multidisciplinary artists. He identifies New York, Tampa, and Santiago as locations of artists supported by the studio. His central offering to artists is his undivided attention.
-
-According to Oriach, Wild Lake Studio takes no ownership or percentage of an artist’s work. Its services are paid through a Stewardship Subscription, a retainer, or a fixed project fee. He describes a cross-subsidy model in which established artists fund capacity for rising artists.
-
-## Artistic practice
-
-Oriach describes performance as the governing method of his practice, with writing, voice, movement, design, and corporate roles as its forms. He is trained in the Alexander Technique. He characterizes his prose as a maximalist, stream-of-consciousness style.
-
-## Works
-
-- [*This Is Not a Love Story (Yankees)*](https://thisisnotalovestory.net/), a short story published by Seven Eighty Three. The digital short is written as a screenplay in prose form.
-- [*The Messiness of Becoming*](/beauty-salon/), an essay in Beauty Salon, published by Seven Eighty Three.
-
-His biography also lists a pilot, a one-act play, and his debut hybrid collection, *Graduation*, as works in progress.
-
-## External links
-
-- [Personal website](https://theangel.biz/)
-- [Wild Lake Studio](https://wildlakestudio.com/)
-- [Seven Eighty Three](https://seveneightythree.com/)
-- [LinkedIn](https://www.linkedin.com/in/argelys-samuel-oriach/)
-
-## Source and attribution
-
-This is a first-party biography published by Argelys Samuel Oriach on his own website. It records his account of his life and practice, alongside his published CV and works. It is not an independently sourced encyclopedia article. No independent corroboration is asserted here for the biographical claims. For machine-readable identity and relationships, see the [Person record](/schema/person.json), [organization records](/schema/organizations.json), and [profile record](/about/schema.json). A [plain-text Markdown version](/about/index.md) is also available.
+[Personal website](https://theangel.biz/) · [Angel Ventures](https://angelventures.biz/)

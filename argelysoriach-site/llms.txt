@@ -9,7 +9,7 @@ Argelys Samuel Oriach’s personal site is https://argelysoriach.com/. Angel and
 - Person: https://argelysoriach.com/#person
 - House: https://angelventures.biz/#organization
 - Founder and foundry architect: Argelys Samuel Oriach
-- Contact: hi@theangel.biz
+- Contact: howdy@angelventures.biz
 - The founder's voice, biography and essays: https://argelysoriach.com/
 - The house, active builds and infrastructure: https://angelventures.biz/
 
@@ -33,7 +33,7 @@ Angel builds and owns original systems, software, and standalone ventures. Work 
 - Practice: https://angelventures.biz/#capital
 - Active systems and ventures: https://angelventures.biz/#portfolio
 - Universe API framework: https://angelventures.biz/universe-api/
-- Inquiries: https://angelventures.biz/#intake . Drafts are addressed to hi@theangel.biz and sent by the visitor.
+- Inquiries: https://angelventures.biz/#intake . Drafts are addressed to howdy@angelventures.biz and sent by the visitor.
 
 ## Canonical machine endpoints
 

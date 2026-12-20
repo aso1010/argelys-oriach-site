@@ -112,7 +112,7 @@
       "additionalName": "Samuel",
       "familyName": "Oriach",
       "url": "https://argelysoriach.com/",
-      "email": "hi@theangel.biz",
+      "email": "howdy@angelventures.biz",
       "jobTitle": [
         "Foundry Architect",
         "Systems Architect",
@@ -771,7 +771,7 @@
       },
       "legalName": "Angel",
       "alternateName": "Angel Ventures",
-      "email": "hi@theangel.biz",
+      "email": "howdy@angelventures.biz",
       "disambiguatingDescription": "Angel is the official company name, also known as Angel Ventures. Argelys Samuel Oriach is its founder and Foundry Architect. His personal website is argelysoriach.com.",
       "logo": "https://angelventures.biz/avatar-branch-v1.png",
       "mainEntityOfPage": {
@@ -1138,7 +1138,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
       </section>
       <section class="gate" aria-labelledby="portal-h">
         <h2 class="mono" id="portal-h">Build inquiry</h2>
-        <p class="terms">All three fields are required. Drafting opens your email app with a message to <a href="mailto:hi@theangel.biz">hi@theangel.biz</a>. You send the message from your email app.</p>
+        <p class="terms">All three fields are required. Drafting opens your email app with a message to <a href="mailto:howdy@angelventures.biz">howdy@angelventures.biz</a>. You send the message from your email app.</p>
         <form id="intake-form" novalidate>
           <div class="field">
             <label class="mono" for="f-name"><span>Name</span><span>Required</span></label>
@@ -1164,9 +1164,9 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
             <span id="gate-ref"></span>
             <span id="gate-stamp"></span>
             <span>Your email app should open with the message. You send the message from your email app. Angel reviews inquiries for alignment with its practice and values.</span>
-            <span>If nothing opens, use this link: <a id="gate-send" href="mailto:hi@theangel.biz">hi@theangel.biz</a></span>
+            <span>If nothing opens, use this link: <a id="gate-send" href="mailto:howdy@angelventures.biz">howdy@angelventures.biz</a></span>
           </div>
-          <noscript><p class="receipt">Scripts are off. Email hi@theangel.biz with your name, venture purpose, current stage and alignment with Angel.</p></noscript>
+          <noscript><p class="receipt">Scripts are off. Email howdy@angelventures.biz with your name, venture purpose, current stage and alignment with Angel.</p></noscript>
         </form>
       </section>
     </div>
@@ -1464,7 +1464,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 
 <script>
 /* Hard gate: three fields, no partial pass. Rejection names the empty fields and stops.
-   Draft the email prepares a message addressed to hi@theangel.biz. */
+   Draft the email prepares a message addressed to howdy@angelventures.biz. */
 (function () {
   var form = document.getElementById('intake-form');
   var submit = document.getElementById('gate-submit');
@@ -1493,7 +1493,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
     while (hex.length < 6) hex = '0' + hex;
     var ref = 'ANGEL-' + hex;
     var body = 'Ref ' + ref + '\n\nName: ' + vals.name + '\n\nVenture and purpose: ' + vals.objective + '\n\nStage and alignment: ' + vals.architecture + '\n';
-    var href = 'mailto:hi@theangel.biz?subject=' + encodeURIComponent('Angel inquiry ' + ref) + '&body=' + encodeURIComponent(body);
+    var href = 'mailto:howdy@angelventures.biz?subject=' + encodeURIComponent('Angel inquiry ' + ref) + '&body=' + encodeURIComponent(body);
     if (href.length > 1900) {
       accept.hidden = true;
       reject.hidden = false;

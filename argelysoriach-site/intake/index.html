@@ -35,7 +35,7 @@
       "legalName": "Angel",
       "alternateName": "Angel Ventures",
       "url": "https://angelventures.biz/",
-      "email": "hi@theangel.biz",
+      "email": "howdy@angelventures.biz",
       "founder": {
         "@id": "https://argelysoriach.com/#person"
       },
@@ -72,7 +72,7 @@
       "givenName": "Argelys",
       "additionalName": "Samuel",
       "familyName": "Oriach",
-      "email": "hi@theangel.biz",
+      "email": "howdy@angelventures.biz",
       "hasOccupation": [
         {
           "@type": "Occupation",
@@ -408,7 +408,7 @@ main .gate :is(input,textarea):focus::placeholder{color:transparent}
         </dl>
       </section>
       <section class="gate" aria-label="Intake portal">
-        <p class="terms">All three fields are required. Drafting opens your email app with a message to hello@seveneightythree.com. Nothing is sent until you send it.</p>
+        <p class="terms">All three fields are required. Drafting opens your email app with a message to howdy@angelventures.biz. Nothing is sent until you send it.</p>
         <form id="intake-form" novalidate>
           <div class="field">
             <label class="mono" for="f-name"><span>Name</span><span>Required</span></label>
@@ -434,9 +434,9 @@ main .gate :is(input,textarea):focus::placeholder{color:transparent}
             <span id="gate-ref"></span>
             <span id="gate-stamp"></span>
             <span>Your email app should open with the message. Nothing is sent until you send it. I review every message within 72 hours. Messages are reviewed manually.</span>
-            <span>If nothing opens, use this link: <a id="gate-send" href="mailto:hello@seveneightythree.com">hello@seveneightythree.com</a></span>
+            <span>If nothing opens, use this link: <a id="gate-send" href="mailto:howdy@angelventures.biz">howdy@angelventures.biz</a></span>
           </div>
-          <noscript><p class="receipt">Scripts are off. Email hello@seveneightythree.com with your name, system objective and current architecture.</p></noscript>
+          <noscript><p class="receipt">Scripts are off. Email howdy@angelventures.biz with your name, system objective and current architecture.</p></noscript>
         </form>
       </section>
     </div>
@@ -447,7 +447,7 @@ main .gate :is(input,textarea):focus::placeholder{color:transparent}
 <footer class="ao-shell ao-footer">
   <div class="ao-footer-bar">
     <nav class="ao-footer-links" aria-label="Footer">
-      <a href="mailto:hello@seveneightythree.com">Contact</a>
+      <a href="mailto:howdy@angelventures.biz">Contact</a>
       <a href="/schema/">Schema</a>
       <a href="/privacy/">Privacy</a>
       <a href="/terms/">Terms</a>
@@ -463,7 +463,7 @@ main .gate :is(input,textarea):focus::placeholder{color:transparent}
 
 <script>
 /* Hard gate: three fields, no partial pass. Rejection names the empty fields and stops.
-   Draft the email prepares a message addressed to hello@seveneightythree.com. */
+   Draft the email prepares a message addressed to howdy@angelventures.biz. */
 (function () {
   var form = document.getElementById('intake-form');
   var submit = document.getElementById('gate-submit');
@@ -492,7 +492,7 @@ main .gate :is(input,textarea):focus::placeholder{color:transparent}
     while (hex.length < 6) hex = '0' + hex;
     var ref = '783-' + hex;
     var body = 'Ref ' + ref + '\n\nName: ' + vals.name + '\n\nSystem Objective: ' + vals.objective + '\n\nCurrent Architecture: ' + vals.architecture + '\n';
-    var href = 'mailto:hello@seveneightythree.com?subject=' + encodeURIComponent('Intake ' + ref) + '&body=' + encodeURIComponent(body);
+    var href = 'mailto:howdy@angelventures.biz?subject=' + encodeURIComponent('Intake ' + ref) + '&body=' + encodeURIComponent(body);
     if (href.length > 1900) {
       accept.hidden = true;
       reject.hidden = false;

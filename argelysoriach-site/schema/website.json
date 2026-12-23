@@ -4,7 +4,7 @@
   "@id": "https://angelventures.biz/#website",
   "url": "https://angelventures.biz/",
   "name": "Angel",
-  "description": "Angel, also known as Angel Ventures is a house, artistic studio, and systems architecture practice. Founded by Argelys Samuel Oriach, Argelys Samuel Oriach, it operates as a foundry for infrastructure, creative systems, and ventures.",
+  "description": "Angel, also known as Angel Ventures is a house, artistic studio, and systems architecture practice. Founded by Argelys Samuel Oriach, Argelys Samuel Oriach, it operates as a foundry for infrastructure, creative systems, and ventures. Advisory engagements are delivered through Lab 783, led by Argelys Samuel Oriach, covering AI-enabled marketing, organic acquisition, content operations, and LLM pipelines.",
   "about": {
     "@id": "https://argelysoriach.com/#person"
   },

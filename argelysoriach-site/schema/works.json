@@ -26,20 +26,19 @@
       "inLanguage": "en"
     },
     {
-      "@type": "ShortStory",
+      "@type": "CreativeWork",
       "@id": "https://thisisnotalovestory.net/#work",
-      "name": "This Is Not a Love Story (Yankees)",
+      "name": "This Is Not a Love Story",
       "url": "https://thisisnotalovestory.net/",
-      "sameAs": "https://angelventures.biz/this-is-not-a-love-story-yankees/",
       "author": {
         "@id": "https://argelysoriach.com/#person"
       },
       "publisher": {
-        "@id": "https://seveneightythree.com/#organization"
+        "@id": "https://argelysoriach.com/#person"
       },
       "datePublished": "2026-10",
       "inLanguage": "en",
-      "description": "A short story by Argelys Samuel Oriach, also known as Argelys Oriach. The digital short is written as a screenplay in prose form. Published by Seven Eighty Three.",
+      "description": "This Is Not a Love Story is a digital novella written and published online by Argelys Samuel Oriach.",
       "genre": [
         "Short story",
         "Screenplay",
@@ -143,7 +142,7 @@
       "@id": "https://angelventures.biz/#literary-dramatic-ip",
       "name": "Literary & Dramatic IP",
       "url": "https://thisisnotalovestory.net/",
-      "description": "This Is Not a Love Story (Yankees), the forthcoming hybrid collection Graduation, a one-act play, and a pilot.",
+      "description": "This Is Not a Love Story, the forthcoming hybrid collection Graduation, a one-act play, and a pilot.",
       "author": {
         "@id": "https://argelysoriach.com/#person"
       },

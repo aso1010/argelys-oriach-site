@@ -913,7 +913,7 @@ h3,.lab-role{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:
 .datum-span path,.datum-span circle{fill:none;stroke:#000000;stroke-width:1;vector-effect:non-scaling-stroke}
 @media(max-width:986px){.datum-span{display:none}}
 .house-node{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s34);justify-items:center;text-align:center;padding:var(--s55)}
-.house-node h2,.nodes h3{max-width:100%;font-size:clamp(var(--s21),6vw,var(--s55));font-weight:800;line-height:1.1;letter-spacing:-.03em;margin:0}
+.house-node .index{font-stretch:normal;margin:0}
 .house-purpose{max-width:55rem}
 .house-node .focus{margin-bottom:var(--s21)}
 .house-node .terms{margin:0}
@@ -979,7 +979,6 @@ h3,.lab-role{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:
  .nodes{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto 1fr auto auto}
  .nodes>.node{display:grid;grid-template-rows:subgrid;grid-row:span 6;padding:var(--s34)}
  .node+.node{border-top:0;border-left:var(--rule)}
- .nodes h3{font-size:clamp(var(--s21),3vw,var(--s55))}
  .node .terms{min-height:var(--s21)}
  .node .destination{margin:0;padding-top:var(--s21);align-self:start}
 }
@@ -1080,7 +1079,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 </header>
 <section class="equilibrium" id="laboratories" aria-labelledby="capital-umbrella">
 <div class="node house-node">
-<h2 id="capital-umbrella">01 / VENTURES</h2>
+<h2 class="index" id="capital-umbrella">01 / HOUSE</h2>
 <div class="house-purpose">
 <p class="focus">Angel, also known as Angel Ventures, is a house and venture foundry. We build and own original systems, software, and standalone ventures, including <a href="https://basalt.fm/">BASALT</a> and <a href="https://apsis.club/">Apsis</a>.</p>
 <p class="terms">ONE HOUSE // TWO WORKING LABS</p></div>
@@ -1110,7 +1109,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 <circle cx="27.5" cy="1000" r="13"/><circle cx="27.5" cy="1000" r="21"/><path d="M19.5 1000 H35.5 M27.5 992 V1008"/>
 </svg>
 <section class="node" aria-labelledby="lab-783">
-<h3 id="lab-783">01.1 / LAB 783</h3>
+<h3 class="index" id="lab-783">01.1 / LAB 783</h3>
 <p class="short">Seven Eighty Three</p>
 <p class="lab-role">Systems Engineering &amp; Advisory</p>
 <p class="focus">Angel’s systems engineering and advisory lab. Turn life experience into domain intelligence and a founder-led company, or hire the lab to advise on marketing systems and internal workflows.</p>
@@ -1118,7 +1117,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 <p class="destination"><a href="https://seveneightythree.com/">Enter Lab 783</a></p>
 </section>
 <section class="node" aria-labelledby="wild-lake">
-<h3 id="wild-lake">01.2 / WILD-LAKE</h3>
+<h3 class="index" id="wild-lake">01.2 / WILD-LAKE</h3>
 <p class="short">Wild Lake Studio</p>
 <p class="lab-role">Artistic Direction &amp; Talent Architecture</p>
 <p class="focus">Angel’s artistic research and development lab, providing sovereign A&amp;R, artistic direction, and studio infrastructure for multidisciplinary artists on fixed retainers.</p>

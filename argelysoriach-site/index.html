@@ -996,7 +996,7 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
 .venture-intake .kinds li+li{margin-top:34px}
 .venture-intake .kinds h3{margin:0 0 13px;font:inherit}.venture-intake .kinds .mono{display:block;margin:0;font-weight:400;font-size:16px;line-height:26px;letter-spacing:0;text-transform:none}
 .venture-intake .audience{font-size:21px;line-height:34px}.venture-intake dt{font-size:13px;line-height:21px;text-transform:uppercase;margin-bottom:8px}.venture-intake dd{margin:0}
-.venture-intake .terms{font-size:13px;line-height:21px;margin:0 0 34px}.venture-intake .avail>.terms{font-family:inherit;font-size:17px;line-height:28px;font-weight:400;text-transform:none;max-width:44ch;margin-bottom:55px}
+.venture-intake .terms{font-size:13px;line-height:21px;margin:0 0 34px}.venture-intake .avail{grid-column:1/-1}.venture-intake .avail>.terms{font-family:inherit;font-size:17px;line-height:28px;font-weight:400;text-transform:none;max-width:none;margin-bottom:0}
 .venture-intake .field{margin-bottom:21px}
 .venture-intake label{display:flex;justify-content:space-between;gap:13px;margin-bottom:8px}
 .venture-intake input,.venture-intake textarea{box-sizing:border-box;display:block;width:100%;min-width:0;max-width:100%;border:1px solid var(--ink);border-radius:0;background:var(--paper);color:var(--ink);padding:13px;font:inherit;font-size:21px;line-height:34px}
@@ -1004,10 +1004,11 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
 .venture-intake ::placeholder{color:var(--ink);opacity:1}.venture-intake :focus::placeholder{color:transparent}
 .venture-intake button{display:flex;justify-content:space-between;gap:34px;max-width:100%;border:1px solid var(--ink);border-radius:0;background:var(--ink);color:var(--paper);padding:13px 21px;font:inherit;font-size:13px;line-height:21px;text-transform:uppercase;letter-spacing:.06em;cursor:pointer}
 .venture-intake button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.venture-intake>.wrap{row-gap:var(--s34)}
 .venture-intake .gate-msg{margin-top:21px;font-size:13px;line-height:21px}
 .sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);border:0}
 [hidden]{display:none!important}
-@media(max-width:987px){.venture-intake{padding:55px 34px}.venture-intake>.wrap{grid-template-columns:1fr;gap:55px}.venture-intake .kinds{font-size:24px}}
+@media(max-width:987px){.venture-intake{padding:55px 34px}.venture-intake>.wrap{grid-template-columns:1fr;row-gap:var(--s34)}.venture-intake .kinds{font-size:24px}}
 
 
 .venture-intake a{color:inherit;text-decoration:underline;text-underline-offset:3px}.venture-intake .receipt span{display:block;margin-top:8px}
@@ -1148,13 +1149,13 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
       <section class="avail" id="availability" aria-labelledby="availability-h">
         <h2 class="mono" id="availability-h">04 / INTAKE // Work with Angel</h2>
         <p class="terms">Angel builds and owns original systems, software, and standalone ventures. Hire Lab 783 for advisory, support a shipping milestone, build with us, or discuss acquiring a standalone system.</p>
-        <ul class="kinds" aria-label="Engagements">
+        </section>
+      <ul class="kinds" aria-label="Engagements">
 <li><h3>Build a company</h3><p class="mono">Bring your expertise, lived experience, or an original idea. We work with you to develop the business model, brand, software, and infrastructure of a company you lead.</p></li>
 <li><h3>Hire the lab</h3><p class="mono"><a href="https://seveneightythree.com/intake/">Engage Argelys Samuel Oriach</a> through <a href="https://seveneightythree.com/capabilities/#advisory">Lab 783</a> for advisory on organic growth, AI search, content strategy, and systems architecture.</p></li>
 <li><h3>Invest in a venture</h3><p class="mono">Back a specific development milestone for <a href="https://basalt.fm/">BASALT</a> or <a href="https://apsis.club/">Apsis</a>. We accept individual investments of $25,000 to $50,000.</p></li>
 <li><h3>Acquire a system</h3><p class="mono">Purchase an existing software platform or independent venture developed by Angel, including <a href="https://communalfoundation.org/" target="_blank" rel="noopener noreferrer">Communal Foundation</a>.</p></li>
 </ul>
-      </section>
       <section class="gate" aria-labelledby="portal-h">
         <h2 class="mono" id="portal-h">Build or advisory inquiry</h2>
         <p class="terms">All fields required. Submitting drafts a message to <a href="mailto:howdy@angelventures.biz">howdy@angelventures.biz</a> in your mail app.</p>

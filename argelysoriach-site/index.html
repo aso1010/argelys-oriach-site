@@ -862,13 +862,12 @@ a:focus-visible{outline:var(--s2) solid var(--ink);outline-offset:var(--s5)}
 .masthead p{margin:0}
 .masthead nav{display:flex;gap:var(--s21);flex-wrap:wrap}
 .identity{margin:var(--s13) 0 var(--s21);font-size:var(--s21);line-height:var(--s34);font-weight:600}
-.axis{text-align:left;padding:var(--s55) var(--s34) var(--s34)}
-.axis .capital-thesis{margin-left:0;margin-right:auto}
+.axis{text-align:center;margin:var(--s55) var(--s34) 0;border:var(--rule);border-bottom:0;padding:var(--s34)}
+.axis .capital-thesis{margin:0 auto;font-size:clamp(var(--s21),3vw,var(--s34));line-height:1.25;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
 .axis .index{margin:0 0 var(--s21);font-size:var(--s13);line-height:var(--s21);text-transform:uppercase;font-weight:600;letter-spacing:.05em}
 h1{font-size:var(--s55);line-height:var(--s55);font-weight:800;font-stretch:110%;margin:0;letter-spacing:-.03em}
 .axis .roles{margin:var(--s21) 0 0;font-size:var(--s13);line-height:var(--s21);text-transform:uppercase;font-weight:500}
 .axis .mandate{margin:var(--s21) 0 0;font-size:var(--s21);line-height:var(--s34)}
-.axis::after{content:"";display:block;height:var(--s34);margin:var(--s34) auto 0}
 .equilibrium{margin:0 var(--s34) var(--s55);position:relative;border:var(--rule)}
 .origin-datum path,.origin-datum circle,.datum path,.datum line,.datum circle,.datum-mobile path,.datum-mobile circle{fill:none;stroke:#000000;stroke-width:1;vector-effect:non-scaling-stroke}
 .datum-mobile{display:none}
@@ -889,9 +888,8 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
 @media(max-width:55rem){h1{font-size:var(--s34);line-height:var(--s55)}h2{font-size:var(--s34);line-height:var(--s55)}}
 @media(max-width:34rem){
  .masthead{padding:var(--s13) var(--s21);align-items:flex-start;flex-direction:column;gap:var(--s13)}
- .axis{padding:var(--s34) var(--s21) 0}
+ .axis{margin:var(--s34) var(--s21) 0;padding:var(--s21) var(--s13)}
  .axis .index{margin-bottom:var(--s13)}
- .axis::after{margin-top:var(--s21);height:var(--s21)}
  .equilibrium{margin:0 var(--s21) var(--s34)}
  .nodes{grid-template-columns:minmax(0,1fr)}
  .node{padding:var(--s21)}
@@ -906,7 +904,6 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
 .hub-surface>.hub-content{flex:1;display:flex;flex-direction:column}
 .hub-surface .equilibrium{flex:1;display:flex;flex-direction:column;margin-bottom:0}
 .hub-surface .nodes{flex:1}
-.axis::after{display:none}
 .house-datum{position:relative;height:var(--s233);border-top:var(--rule)}
 .datum-span{display:block;width:100%;height:100%}
 .house-datum .origin-datum{display:block;position:absolute;inset:0;width:377px;max-width:100%;height:100%;margin:0 auto}

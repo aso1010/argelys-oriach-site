@@ -878,7 +878,7 @@ h1{font-size:var(--s55);line-height:var(--s55);font-weight:800;font-stretch:110%
 .node .index{font-size:var(--s13);line-height:var(--s21);margin:0 0 var(--s34);text-transform:uppercase;font-weight:600;letter-spacing:.05em}
 h2{font-size:var(--s55);line-height:var(--s55);font-weight:800;font-stretch:110%;letter-spacing:-.03em;margin:0}
 .short{font-size:var(--s21);line-height:var(--s34);font-weight:500;margin:var(--s8) 0 var(--s34)}
-h3,.lab-role{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--s21)}
+h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--s21)}
 .focus{font-size:var(--s21);line-height:var(--s34);margin:0 0 var(--s34)}
 .terms{margin:0 0 var(--s34);font-size:var(--s13);line-height:var(--s21);font-weight:600;text-transform:uppercase}
 .node .destination{display:block;margin-top:auto;border-top:var(--rule);padding-top:var(--s21);font-size:var(--s21);line-height:var(--s34);font-weight:700;overflow-wrap:anywhere}
@@ -913,11 +913,12 @@ h3,.lab-role{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:
 .datum-span path,.datum-span circle{fill:none;stroke:#000000;stroke-width:1;vector-effect:non-scaling-stroke}
 @media(max-width:986px){.datum-span{display:none}}
 .house-node{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s34);justify-items:center;text-align:center;padding:var(--s55)}
-.house-node .index{font-stretch:normal;margin:0}
+.house-node h2{max-width:none;font-size:var(--s55);line-height:1}
 .house-purpose{max-width:55rem}
+.house-node .index{margin-bottom:var(--s21)}
 .house-node .focus{margin-bottom:var(--s21)}
 .house-node .terms{margin:0}
-@media(max-width:986px){.house-node{grid-template-columns:minmax(0,1fr);gap:var(--s34);padding:var(--s21)}}
+@media(max-width:986px){.house-node{grid-template-columns:minmax(0,1fr);gap:var(--s34);padding:var(--s21)}.house-node h2{font-size:var(--s34)}}
 .hub-continue{display:block;align-self:center;margin:var(--s13) 0;padding:var(--s5) var(--s13);font-size:var(--s21);line-height:var(--s34);text-decoration:none}
 .masthead{padding-right:var(--s144)}
 .hub-menu{position:fixed;right:var(--s21);top:var(--s13);z-index:10;background:var(--paper);color:var(--ink);border:var(--rule);font-size:var(--s13);line-height:var(--s21)}
@@ -976,9 +977,10 @@ h3,.lab-role{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:
 
 
 @media(min-width:987px){
- .nodes{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto 1fr auto auto}
- .nodes>.node{display:grid;grid-template-rows:subgrid;grid-row:span 6;padding:var(--s34)}
+ .nodes{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto auto 1fr auto auto}
+ .nodes>.node{display:grid;grid-template-rows:subgrid;grid-row:span 7;padding:var(--s34)}
  .node+.node{border-top:0;border-left:var(--rule)}
+ .node h2{font-size:clamp(34px,3vw,55px);line-height:1}
  .node .terms{min-height:var(--s21)}
  .node .destination{margin:0;padding-top:var(--s21);align-self:start}
 }
@@ -1073,17 +1075,17 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 </header>
 <div class="hub-content">
 <header class="axis">
-<p class="index">00 / ANGEL</p>
+<p class="index">00 / Angel</p>
 <p class="capital-thesis">An artistic practice by <a href="https://argelysoriach.com/">Argelys Samuel Oriach</a>.</p>
 
 </header>
-<section class="equilibrium" id="laboratories" aria-labelledby="capital-umbrella">
-<div class="node house-node">
-<h2 class="index" id="capital-umbrella">01 / HOUSE</h2>
-<div class="house-purpose">
+<section class="equilibrium" id="laboratories" aria-label="Angel house and its two laboratories">
+<section class="node house-node" aria-labelledby="capital-umbrella">
+<div class="house-heading"><p class="index">01 / HOUSE</p><h2 id="capital-umbrella">Ventures</h2></div>
+<div class="house-purpose"><h3>House, Studio &amp; Systems Architecture</h3>
 <p class="focus">Angel, also known as Angel Ventures, is a house and venture foundry. We build and own original systems, software, and standalone ventures, including <a href="https://basalt.fm/">BASALT</a> and <a href="https://apsis.club/">Apsis</a>.</p>
 <p class="terms">ONE HOUSE // TWO WORKING LABS</p></div>
-</div>
+</section>
 <div class="house-datum">
 <svg class="datum-span" viewBox="0 0 1200 233" preserveAspectRatio="none" aria-hidden="true">
 <path d="M0 178 H1200 M300 191 V233 M900 191 V233"/>
@@ -1109,17 +1111,19 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 <circle cx="27.5" cy="1000" r="13"/><circle cx="27.5" cy="1000" r="21"/><path d="M19.5 1000 H35.5 M27.5 992 V1008"/>
 </svg>
 <section class="node" aria-labelledby="lab-783">
-<h3 class="index" id="lab-783">01.1 / Systems Lab</h3>
+<p class="index">01.1 / Systems Lab</p>
+<h2 id="lab-783">Lab 783</h2>
 <p class="short">Seven Eighty Three</p>
-<p class="lab-role">Systems Engineering &amp; Advisory</p>
+<h3>Systems Engineering &amp; Advisory</h3>
 <p class="focus">Angel’s systems engineering and advisory lab. Turn life experience into domain intelligence and a founder-led company, or hire the lab to advise on marketing systems and internal workflows.</p>
 <p class="terms" aria-hidden="true"></p>
 <p class="destination"><a href="https://seveneightythree.com/">Enter Lab 783</a></p>
 </section>
 <section class="node" aria-labelledby="wild-lake">
-<h3 class="index" id="wild-lake">01.2 / WILD-LAKE</h3>
+<p class="index">01.2 / Artists Lab</p>
+<h2 id="wild-lake">Wild-Lake</h2>
 <p class="short">Wild Lake Studio</p>
-<p class="lab-role">Artistic Direction &amp; Talent Architecture</p>
+<h3>Artistic Direction &amp; Talent Architecture</h3>
 <p class="focus">Angel’s artistic research and development lab, providing sovereign A&amp;R, artistic direction, and studio infrastructure for multidisciplinary artists on fixed retainers.</p>
 <p class="terms">0% IP ownership / 0% revenue share</p>
 <p class="destination"><a href="https://wildlakestudio.com/">Enter Wild-Lake</a></p>

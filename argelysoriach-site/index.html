@@ -1026,6 +1026,41 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 
 *,*::before,*::after{border-radius:0}
 @media(max-width:767px){.capital-ledger{grid-template-columns:1fr}.venture-intake{padding-inline:21px}}
+
+/* Shared placement for Method, Portfolio and Intake */
+.capital,.venture-intake{
+  --tracks:repeat(2,minmax(0,1fr));
+  --gutter:var(--s55);
+  --section-space:var(--s89);
+  padding:var(--section-space) var(--s34)
+}
+.capital-wrap,.venture-intake>.wrap{max-width:1920px;margin-inline:auto}
+.capital-grid,.capital-ledger,.venture-intake>.wrap{
+  display:grid;grid-template-columns:var(--tracks);column-gap:var(--gutter)
+}
+.capital-grid{margin:0;row-gap:var(--s34)}
+.capital-grid p:last-child,.capital-ledger,.venture-intake .kinds{margin-bottom:0}
+#deployments{margin-top:var(--section-space)}
+.capital .index,.venture-intake .index{
+  font:600 var(--s13)/var(--s21) var(--mono);letter-spacing:.05em;
+  margin:0 0 var(--s21);padding-left:var(--s13);border-left:1px solid var(--accent)
+}
+.capital h2,.venture-intake #availability-h{
+  font:800 clamp(34px,4vw,55px)/1 var(--type);letter-spacing:-.03em;
+  margin:0 0 var(--s34);text-transform:none
+}
+.capital-grid p,.capital-ledger li p,.venture-intake .avail>.terms,.venture-intake .kinds .mono{
+  font:400 17px/28px var(--type);letter-spacing:normal
+}
+.capital-ledger li>a,.venture-intake .kinds h3,.venture-intake #portal-h{
+  font:750 var(--s21)/var(--s34) var(--type);letter-spacing:normal
+}
+.venture-intake #portal-h{margin:0 0 var(--s13)}
+@media(max-width:987px){
+  .capital,.venture-intake{--tracks:minmax(0,1fr);--section-space:var(--s55);padding-inline:var(--s21)}
+  .capital-ledger li{grid-template-columns:minmax(0,1fr);border-bottom:var(--rule)}
+  .venture-intake .gate{min-width:0;overflow-wrap:anywhere}
+}
 </style>
 <link rel="alternate" type="application/json" href="/universe.json" title="Universe registry"><script>(()=>{const freeze=o=>{Object.values(o).forEach(v=>{if(v&&typeof v==="object")freeze(v)});return Object.freeze(o)};Object.defineProperty(window,"UNIVERSE_NODE",{value:freeze({"id":"angelventures-01","resonance_hz":7.83,"registry":"https://angelventures.biz/universe.json","ventures":[{"id":"casa-josefin-01","resonance_hz":7.83,"domain":"casajosefin.com","canonical_url":"https://casajosefin.com/","organization_id":"https://casajosefin.com/#organization","classification":"Culinary Publishing House & Domestic Archive","principal":"Josefin Oriach","parent":"seveneightythree.com","publishing_rail":"apsis.club","platform_take_rate":0.0,"locations":["Tampa, FL","New York, NY"],"pillars":["The Table","The Page","The House"],"pillar_records":[{"name":"The Table","path":"/table.html","sku":"CJ-T-001","description":"Small-batch heirloom pantry staples: 55 numbered jars. Single-table supper residencies capped at 8 or 13 seats."},{"name":"The Page","path":"/page.html","sku":"CJ-P-001","description":"Saddle-stitched kitchen monographs, unmediated recipes, and essays on domestic labor. Chapbook 001: 100 numbered copies."},{"name":"The House","path":"/house.html","sku":"CJ-H-001","description":"Domestic order, spatial reset protocols, pantry architecture, and non-toxic material care. Manual 001."}],"coordinate_token":"#F5F2EB","datum_marker":"#8C3B2B"}],"name":"Angel","alternate_name":"Angel Ventures","practice_description":"Angel, also known as Angel Ventures, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club. Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.","canonical_url":"https://angelventures.biz/","organization_id":"https://angelventures.biz/#organization","person_id":"https://argelysoriach.com/#person","practice_url":"https://angelventures.biz/","holding_entity":"Angel","holding_url":"https://angelventures.biz/","principal":"Argelys Samuel Oriach","principal_role":"Foundry Architect at Angel","practice_name":"Angel","practice_short_name":"Angel"}),writable:false,configurable:false})})();</script>
 <meta property="og:image:type" content="image/png">
@@ -1128,20 +1163,21 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 </div>
 <section class="capital" id="capital" aria-labelledby="capital-title"><div class="capital-wrap">
 <p class="index">02 / METHOD</p>
-<div class="capital-grid"><div><h2 id="capital-title">How we build</h2>
+<h2 id="capital-title">How we build</h2>
+<div class="capital-grid"><div>
 <p>We turn a person’s life experience and worldview into domain intelligence, then build original systems, products, or founder-led companies around it. Everything ships through the <a href="https://argelysoriach.com/universe-api/">Universe API</a>, our dual macro-micro design framework connecting narrative identity to bare-metal web infrastructure.</p>
 <p>Through <a href="https://seveneightythree.com/capabilities/#advisory">Lab 783</a>, we also advise existing teams and organizations. We help replace external SEO and content vendors with custom internal workflows designed to lower overhead and increase publishing velocity. Advisory can be hired on its own, with scope and fees agreed before work begins.</p>
 <p>Individual builds accept direct $25K to $50K angel or patron checks to fund specific shipping milestones, without raising bloated venture rounds.</p>
 </div>
 <dl class="allocation"><div><dt>Model</dt><dd>House &amp; Studio</dd></div><div><dt>Contribution</dt><dd>Architecture &amp; Co-building</dd></div><div><dt>Framework</dt><dd>Universe API</dd></div><div><dt>Governance</dt><dd>Sovereign Ownership</dd></div></dl></div>
-<section id="deployments" aria-labelledby="ecosystem-h"><h3 id="ecosystem-h">03 / PORTFOLIO // Systems &amp; Ventures</h3><div id="systems"><ul class="capital-ledger" id="portfolio"><li><a href="https://seveneightythree.com/" target="_blank" rel="noopener">Lab 783</a><p>Systems engineering and advisory, including marketing systems and internal workflows. Framework: <a href="/universe-api/">Universe API</a>.</p></li><li><a href="https://wildlakestudio.com/" target="_blank" rel="noopener">Wild-Lake</a><p>A venture within Angel / Artistic direction and talent architecture.</p></li><li><a href="https://basalt.fm/" target="_blank" rel="noopener">BASALT</a><p>Deterministic 7.83 Hz acoustic calibration engine, radio tuner, and PCM WAV mastering API.</p></li><li><a href="https://apsis.club/" target="_blank" rel="noopener">Apsis</a><p>Zero-commission direct-to-fan publishing and live broadcast engine with Apogee and Perigee brackets.</p></li><li><a href="https://bullpen.vip/" target="_blank" rel="noopener">Bullpen</a><p>Zero-commission kinematic swing telemetry and private video coaching lab for baseball players.</p></li><li><a href="https://communalfoundation.org/" target="_blank" rel="noopener">Communal Foundation</a><p>Closed-loop food-systems architecture routing chef networks, demand, and delivery on the Food API specification. Documented and available for acquisition.</p></li><li><a href="https://retentionrail.io/" target="_blank" rel="noopener">Retention Rail</a><p>Post-sale net dollar retention and recurring revenue infrastructure.</p></li><li><a href="https://casajosefin.com/" target="_blank" rel="noopener">Casa Josefin</a><p>Culinary publishing venture and domestic archive: The Table, The Page, The House.</p></li><li><a href="https://pogo.vet/" target="_blank" rel="noopener">Pogo</a><p>Canine lineage verification ledger and 7.83 Hz calming audio protocol.</p></li><li><a href="https://thisisnotalovestory.net/" target="_blank" rel="noopener">Literary &amp; Dramatic IP</a><p>This Is Not a Love Story, a digital novella written as a screenplay in prose form; the forthcoming hybrid collection Graduation; a one-act play; and a pilot.</p></li></ul></div></section>
+<section id="deployments" aria-labelledby="ecosystem-h"><p class="index">03 / PORTFOLIO</p><h2 id="ecosystem-h">Systems &amp; Ventures</h2><div id="systems"><ul class="capital-ledger" id="portfolio"><li><a href="https://seveneightythree.com/" target="_blank" rel="noopener">Lab 783</a><p>Systems engineering and advisory, including marketing systems and internal workflows. Framework: <a href="/universe-api/">Universe API</a>.</p></li><li><a href="https://wildlakestudio.com/" target="_blank" rel="noopener">Wild-Lake</a><p>A venture within Angel / Artistic direction and talent architecture.</p></li><li><a href="https://basalt.fm/" target="_blank" rel="noopener">BASALT</a><p>Deterministic 7.83 Hz acoustic calibration engine, radio tuner, and PCM WAV mastering API.</p></li><li><a href="https://apsis.club/" target="_blank" rel="noopener">Apsis</a><p>Zero-commission direct-to-fan publishing and live broadcast engine with Apogee and Perigee brackets.</p></li><li><a href="https://bullpen.vip/" target="_blank" rel="noopener">Bullpen</a><p>Zero-commission kinematic swing telemetry and private video coaching lab for baseball players.</p></li><li><a href="https://communalfoundation.org/" target="_blank" rel="noopener">Communal Foundation</a><p>Closed-loop food-systems architecture routing chef networks, demand, and delivery on the Food API specification. Documented and available for acquisition.</p></li><li><a href="https://retentionrail.io/" target="_blank" rel="noopener">Retention Rail</a><p>Post-sale net dollar retention and recurring revenue infrastructure.</p></li><li><a href="https://casajosefin.com/" target="_blank" rel="noopener">Casa Josefin</a><p>Culinary publishing venture and domestic archive: The Table, The Page, The House.</p></li><li><a href="https://pogo.vet/" target="_blank" rel="noopener">Pogo</a><p>Canine lineage verification ledger and 7.83 Hz calming audio protocol.</p></li><li><a href="https://thisisnotalovestory.net/" target="_blank" rel="noopener">Literary &amp; Dramatic IP</a><p>This Is Not a Love Story, a digital novella written as a screenplay in prose form; the forthcoming hybrid collection Graduation; a one-act play; and a pilot.</p></li></ul></div></section>
 
 </div></section>
 
 <section class="venture-intake" id="intake" aria-labelledby="availability-h">
     <div class="wrap">
       <section class="avail" id="availability" aria-labelledby="availability-h">
-        <h2 class="mono" id="availability-h">04 / INTAKE // Work with Angel</h2>
+        <p class="index">04 / INTAKE</p><h2 id="availability-h">Work with Angel</h2>
         <p class="terms">Angel builds and owns original systems, software, and standalone ventures. Hire Lab 783 for advisory, support a shipping milestone, build with us, or discuss acquiring a standalone system.</p>
         </section>
       <ul class="kinds" aria-label="Engagements">
@@ -1151,7 +1187,7 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 <li><h3>Acquire a system</h3><p class="mono">Purchase an existing software platform or independent venture developed by Angel, including <a href="https://communalfoundation.org/" target="_blank" rel="noopener noreferrer">Communal Foundation</a>.</p></li>
 </ul>
       <section class="gate" aria-labelledby="portal-h">
-        <h2 class="mono" id="portal-h">Build or advisory inquiry</h2>
+        <h3 id="portal-h">Build or advisory inquiry</h3>
         <p class="terms">All fields required. Submitting drafts a message to <a href="mailto:howdy@angelventures.biz">howdy@angelventures.biz</a> in your mail app.</p>
         <form id="intake-form" novalidate>
           <div class="field">

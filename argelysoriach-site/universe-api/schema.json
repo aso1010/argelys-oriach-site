@@ -30,7 +30,13 @@
     "Definition",
     "Operating Philosophy",
     "Spirit and engineering",
-    "Baseline"
+    "Baseline",
+    "In practice"
   ],
-  "inLanguage": "en"
+  "inLanguage": "en",
+  "mentions": {
+    "@type": "CreativeWork",
+    "name": "This Is Not a Love Story",
+    "url": "https://thisisnotalovestory.net/"
+  }
 }

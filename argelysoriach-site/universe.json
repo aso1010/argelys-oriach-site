@@ -214,5 +214,19 @@
     "Operates as a foundry for systems and ventures"
   ],
   "entity_name": "Angel",
-  "principal_index": "https://argelysoriach.com/"
+  "principal_index": "https://argelysoriach.com/",
+  "framework": {
+    "id": "https://angelventures.biz/universe-api/#framework",
+    "name": "Universe API",
+    "url": "https://angelventures.biz/universe-api/",
+    "definition": "The Universe API is a foundational macro-systems design framework grounded in first-principles engineering and sovereign logic.",
+    "baseline": [
+      "Closed-loop systems",
+      "Sovereign logic",
+      "Asset-based leverage",
+      "First-principles engineering",
+      "Organic/unforced biological growth",
+      "Infrastructure designed to compound rather than extract"
+    ]
+  }
 }

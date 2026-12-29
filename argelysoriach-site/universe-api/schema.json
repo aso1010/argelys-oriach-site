@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://angelventures.biz/universe-api/#framework",
+  "url": "https://angelventures.biz/universe-api/",
+  "headline": "Universe API",
+  "description": "The Universe API is a foundational macro-systems design framework grounded in first-principles engineering and sovereign logic.",
+  "abstract": "The operating philosophy centers on re-architecting digital infrastructure from the mulch up: replacing synthetic friction with closed-loop systems, asset-based leverage, and forms of growth that emerge organically rather than through extractive mechanisms.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://argelysoriach.com/#person",
+    "name": "Argelys Samuel Oriach",
+    "url": "https://argelysoriach.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Angel",
+    "@id": "https://angelventures.biz/#organization",
+    "url": "https://angelventures.biz/"
+  },
+  "keywords": [
+    "Closed-loop systems",
+    "Sovereign logic",
+    "Asset-based leverage",
+    "First-principles engineering",
+    "Organic/unforced biological growth",
+    "Infrastructure designed to compound rather than extract"
+  ],
+  "articleSection": [
+    "Definition",
+    "Operating Philosophy",
+    "Spirit and engineering",
+    "Baseline"
+  ],
+  "inLanguage": "en"
+}

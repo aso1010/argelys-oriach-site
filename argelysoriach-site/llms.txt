@@ -40,7 +40,7 @@ Angel builds and owns original systems, software, and standalone ventures. Work 
 
 - Practice: https://angelventures.biz/#capital
 - Active systems and ventures: https://angelventures.biz/#portfolio
-- Universe API framework: https://angelventures.biz/universe-api/
+- [Universe API](https://angelventures.biz/universe-api/) by Argelys Samuel Oriach. The Universe API is a foundational macro-systems design framework grounded in first-principles engineering and sovereign logic.
 - Inquiries: https://angelventures.biz/#intake . Drafts are addressed to howdy@angelventures.biz and sent by the visitor.
 
 ## Canonical machine endpoints

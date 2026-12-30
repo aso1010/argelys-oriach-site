@@ -909,15 +909,17 @@ h3{font-size:var(--s21);line-height:var(--s34);font-weight:700;margin:0 0 var(--
 .house-datum .origin-datum{display:block;position:absolute;inset:0;width:377px;max-width:100%;height:100%;margin:0 auto}
 .datum-span path,.datum-span circle{fill:none;stroke:#000000;stroke-width:1;vector-effect:non-scaling-stroke}
 @media(max-width:986px){.datum-span{display:none}}
-.house-node{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s34);justify-items:center;text-align:center;padding:var(--s55)}
+.house-node{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s21);justify-items:center;text-align:center;padding:var(--s55)}
 .house-node h2{max-width:none;font-size:var(--s55);line-height:1}
-.house-purpose{max-width:55rem}
+.house-purpose{max-width:55rem;text-wrap:balance}
+.house-heading h2,.house-purpose h3{margin:0}
+.house-purpose h3{margin-bottom:var(--s21)}
 .house-node .index{margin-bottom:var(--s21)}
 .house-node .focus{margin-bottom:var(--s21)}
 .house-node .terms{margin:0}
-@media(max-width:986px){.house-node{grid-template-columns:minmax(0,1fr);gap:var(--s34);padding:var(--s21)}.house-node h2{font-size:var(--s34)}}
+@media(max-width:986px){.house-node{grid-template-columns:minmax(0,1fr);gap:var(--s21);padding:var(--s34) var(--s21)}.house-node .index{margin-bottom:var(--s13)}.house-node h2{font-size:var(--s34)}}
 .hub-continue{display:block;align-self:center;margin:var(--s13) 0;padding:var(--s5) var(--s13);font-size:var(--s21);line-height:var(--s34);text-decoration:none}
-.masthead{padding-right:var(--s144)}
+.masthead{display:contents}
 .hub-menu{position:fixed;right:var(--s21);top:var(--s13);z-index:10;background:var(--paper);color:var(--ink);border:var(--rule);font-size:var(--s13);line-height:var(--s21)}
 .hub-menu summary{cursor:pointer;padding:var(--s8) var(--s13);list-style:none;font-weight:600;text-transform:uppercase}
 .hub-menu summary::-webkit-details-marker{display:none}
@@ -1099,7 +1101,6 @@ input:focus-visible,textarea:focus-visible{background:#000000;color:#FFFFFF}
 </header>
 <div class="hub-surface">
 <header class="masthead">
-<div class="capital-telemetry"><p>Angel | House &amp; Venture Foundry</p></div>
 <details class="hub-menu" id="site-menu">
 <summary>Menu</summary>
 <nav aria-label="Site">

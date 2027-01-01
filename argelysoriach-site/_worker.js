@@ -1,4 +1,43 @@
-const CANONICAL_HOST = 'angelventures.biz';
+const migrated = new Map(Object.entries({
+  "/mark.svg": "/mark.svg",
+  "/schema.json": "/schema.json",
+  "/": "/",
+  "/index.html": "/",
+  "/schema/website.json": "/schema/website.json",
+  "/schema/works.json": "/schema/works.json",
+  "/schema/person.json": "/schema/person.json",
+  "/schema/deployments.json": "/schema/deployments.json",
+  "/schema/organizations.json": "/schema/organizations.json",
+  "/universe.json": "/universe.json",
+  "/universe-node.js": "/universe-node.js",
+  "/universe-api/": "/universe-api/",
+  "/universe-api/index.html": "/universe-api/",
+  "/universe-api": "/universe-api/",
+  "/robots.txt": "/robots.txt",
+  "/sitemap.xml": "/sitemap.xml",
+  "/llms.txt": "/llms.txt",
+  "/schema/": "/schema/",
+  "/schema/index.html": "/schema/",
+  "/schema": "/schema/",
+  "/terms/": "/terms/",
+  "/terms/index.html": "/terms/",
+  "/terms": "/terms/",
+  "/privacy/": "/privacy/",
+  "/privacy/index.html": "/privacy/",
+  "/privacy": "/privacy/",
+  "/catalogue-001/": "/catalogue-001/",
+  "/catalogue-001/index.html": "/catalogue-001/",
+  "/catalogue-001": "/catalogue-001/",
+  "/catalogue-002/": "/catalogue-002/",
+  "/catalogue-002/index.html": "/catalogue-002/",
+  "/catalogue-002": "/catalogue-002/",
+  "/home": "/",
+  "/intake": "/#intake",
+  "/intake/": "/#intake",
+  "/practice": "/#systems",
+  "/practice/": "/#systems",
+  "/schema/biography.json": "https://argelysoriach.com/schema/biography.json"
+}));
 
 export default {
   async fetch(request, env) {
@@ -14,6 +53,12 @@ export default {
       return env.PERSONAL_SITE.fetch(request);
     }
 
+    if (migrated.has(url.pathname)) {
+      const to = new URL(migrated.get(url.pathname), 'https://carryingcapacity.net/');
+      to.search = url.search;
+      return Response.redirect(to.href, 301);
+    }
+
     const personalPages = new Set(["beauty-salon", "cv", "portfolio", "archive", "ethos", "nothing-artist", "matter-and-body-architecture", "mad-matter", "sovereignty", "banana-republic", "community-presentation"]);
     const firstSegment = url.pathname.split('/')[1];
     if (personalPages.has(firstSegment) || firstSegment === 'beauty-supply') {
@@ -27,10 +72,6 @@ export default {
       return Response.redirect('https://thisisnotalovestory.net/', 301);
     }
 
-    if (url.pathname === '/schema/biography.json') return Response.redirect('https://argelysoriach.com/schema/biography.json', 301);
-    if (url.pathname === '/intake' || url.pathname === '/intake/') {
-      return Response.redirect('https://angelventures.biz/' + url.search + '#intake', 301);
-    }
     const personal = { '/about': 'bio', '/about/': 'bio' };
     if (personal[url.pathname]) {
       const destination = new URL('https://argelysoriach.com/');
@@ -38,29 +79,11 @@ export default {
       destination.hash = personal[url.pathname];
       return new Response(null, { status: 301, headers: { Location: destination.href } });
     }
-    if (url.pathname === '/practice' || url.pathname === '/practice/') {
-      return new Response(null, { status: 301, headers: { Location: 'https://angelventures.biz/#portfolio' } });
-    }
-
     if (url.pathname === '/biography' || url.pathname.startsWith('/biography/')) {
       const destination = new URL('https://argelysoriach.com/');
       destination.search = url.search;
       destination.hash = 'bio';
       return new Response(null, { status: 301, headers: { Location: destination.href } });
-    }
-
-    const redirectPath = url.pathname === '/beauty-supply'
-      ? '/beauty-salon/'
-      : url.pathname === '/home' ? '/' : null;
-
-    if (url.protocol !== 'https:' || url.host !== CANONICAL_HOST || redirectPath !== null) {
-      url.protocol = 'https:';
-      url.host = CANONICAL_HOST;
-      if (redirectPath !== null) url.pathname = redirectPath;
-      return new Response(null, {
-        status: 301,
-        headers: { Location: url.href },
-      });
     }
 
     return env.ASSETS.fetch(request);
